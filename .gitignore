@@ -1,0 +1,43 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+backend/instance/
+node_modules/
+frontend/dist/
+.env
+*.db
+.DS_Store
+.vscode/
+_to_delete/
+experiments/data/
+experiments/venv/
+
+
+# secrets
+.env
+*.env
+!.env.example
+
+# Python
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local data (database, uploaded PDFs, model cache)
+backend/instance/
+*.db
+*.sqlite3
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

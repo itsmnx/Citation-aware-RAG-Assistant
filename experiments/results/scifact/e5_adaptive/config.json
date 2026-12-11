@@ -1,0 +1,111 @@
+{
+  "dataset": "scifact",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "candidates": 100,
+  "rrf_k": 60,
+  "cutoff": 10,
+  "tie_break": [
+    "Hybrid",
+    "BM25",
+    "Dense"
+  ],
+  "seed": 0,
+  "features": [
+    "n_terms",
+    "mean_idf",
+    "max_idf",
+    "frac_rare_terms",
+    "frac_unknown_terms",
+    "has_digit",
+    "n_acronyms",
+    "bm25_top1",
+    "bm25_gap",
+    "bm25_top1_vs_mean10",
+    "dense_top1",
+    "dense_gap",
+    "dense_top1_vs_mean10",
+    "overlap_top10",
+    "bm25_top1_in_dense_top10",
+    "dense_top1_in_bm25_top10"
+  ],
+  "train_queries": 809,
+  "test_queries": 300,
+  "train_labels": {
+    "BM25": 92,
+    "Dense": 109,
+    "Hybrid": 608
+  },
+  "test_labels": {
+    "BM25": 39,
+    "Dense": 37,
+    "Hybrid": 224
+  },
+  "classifiers": {
+    "Logistic regression": {
+      "cv_accuracy_train": 0.5414,
+      "test_accuracy": 0.5567,
+      "confusion_matrix_test": {
+        "labels": [
+          "BM25",
+          "Dense",
+          "Hybrid"
+        ],
+        "rows_true_cols_predicted": [
+          [
+            23,
+            9,
+            7
+          ],
+          [
+            12,
+            20,
+            5
+          ],
+          [
+            45,
+            55,
+            124
+          ]
+        ]
+      },
+      "choices_on_test": {
+        "BM25": 80,
+        "Dense": 84,
+        "Hybrid": 136
+      }
+    },
+    "Random forest": {
+      "cv_accuracy_train": 0.6613,
+      "test_accuracy": 0.6667,
+      "confusion_matrix_test": {
+        "labels": [
+          "BM25",
+          "Dense",
+          "Hybrid"
+        ],
+        "rows_true_cols_predicted": [
+          [
+            19,
+            8,
+            12
+          ],
+          [
+            5,
+            23,
+            9
+          ],
+          [
+            25,
+            41,
+            158
+          ]
+        ]
+      },
+      "choices_on_test": {
+        "BM25": 49,
+        "Dense": 72,
+        "Hybrid": 179
+      }
+    }
+  }
+}

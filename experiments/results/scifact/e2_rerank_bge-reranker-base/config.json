@@ -1,0 +1,13 @@
+{
+  "dataset": "scifact",
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "reranker": "BAAI/bge-reranker-base",
+  "pools": [
+    10,
+    20,
+    50
+  ],
+  "rrf_k": 60,
+  "max_length": 512,
+  "rerank_seconds_per_query_top50": 37.023
+}

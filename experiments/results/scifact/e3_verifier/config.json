@@ -1,0 +1,82 @@
+{
+  "split": "dev (test labels are hidden)",
+  "pairs_train": 919,
+  "pairs_dev": 340,
+  "labels_train": {
+    "Supported": 370,
+    "Contradicted": 194,
+    "Unsupported": 355
+  },
+  "labels_dev": {
+    "Supported": 138,
+    "Contradicted": 71,
+    "Unsupported": 131
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "similarity_threshold_from_train": 0.545,
+  "nli_model": "cross-encoder/nli-deberta-v3-base",
+  "nli_output_order": [
+    "contradiction",
+    "entailment",
+    "neutral"
+  ],
+  "best_sentence_rule": "max entailment vs max contradiction, NEI if both < 0.5",
+  "confusion_matrices": {
+    "labels": [
+      "Supported",
+      "Contradicted",
+      "Unsupported"
+    ],
+    "Similarity threshold": [
+      [
+        103,
+        0,
+        35
+      ],
+      [
+        48,
+        0,
+        23
+      ],
+      [
+        44,
+        0,
+        87
+      ]
+    ],
+    "NLI, whole abstract": [
+      [
+        14,
+        9,
+        115
+      ],
+      [
+        2,
+        28,
+        41
+      ],
+      [
+        0,
+        8,
+        123
+      ]
+    ],
+    "NLI, best sentence": [
+      [
+        48,
+        49,
+        41
+      ],
+      [
+        3,
+        59,
+        9
+      ],
+      [
+        5,
+        57,
+        69
+      ]
+    ]
+  }
+}

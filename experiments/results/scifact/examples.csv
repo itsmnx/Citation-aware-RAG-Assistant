@@ -1,0 +1,11 @@
+winner,difference,query_id,query
+BM25,1.0,743,Macrolides protect against myocardial infarction.
+BM25,1.0,70,Activation of PPM1D suppresses p53 function.
+BM25,1.0,660,Ivermectin is used to treat onchocerciasis.
+BM25,1.0,294,Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.
+BM25,1.0,198,CCL19 is absent within dLNs.
+Dense,1.0,1088,Silencing of Bcl2 is important for the maintenance and progression of tumors.
+Dense,1.0,1278,The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.
+Dense,1.0,1279,The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.
+Dense,1.0,1382,aPKCz causes tumour enhancement by affecting glutamine metabolism.
+Dense,1.0,514,High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.

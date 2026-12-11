@@ -1,0 +1,4 @@
+pair,wins,ties,losses,queries
+BM25 vs Dense,74,159,67,300
+Hybrid (RRF) vs BM25,58,202,40,300
+Hybrid (RRF) vs Dense,79,184,37,300

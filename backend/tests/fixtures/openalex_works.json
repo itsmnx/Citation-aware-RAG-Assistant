@@ -1,0 +1,27 @@
+{
+  "meta": {"count": 2},
+  "results": [
+    {
+      "id": "https://openalex.org/W0000000001",
+      "display_name": "Example Study of Hybrid Retrieval",
+      "publication_year": 2024,
+      "doi": "https://doi.org/10.1234/EXAMPLE.1",
+      "authorships": [{"author": {"display_name": "A. Author"}}, {"author": {"display_name": "B. Author"}}],
+      "primary_location": {"landing_page_url": "https://example.org/paper1",
+                           "source": {"display_name": "Example Journal"}},
+      "best_oa_location": {"pdf_url": "https://example.org/paper1.pdf"},
+      "abstract_inverted_index": {"Hybrid": [0], "retrieval": [1, 5], "combines": [2], "sparse": [3], "dense": [4]}
+    },
+    {
+      "id": "https://openalex.org/W0000000002",
+      "display_name": "Example Paper Without Abstract",
+      "publication_year": 2021,
+      "doi": null,
+      "authorships": [],
+      "primary_location": null,
+      "best_oa_location": null,
+      "abstract_inverted_index": null
+    },
+    {"id": "https://openalex.org/W0000000003", "display_name": "", "publication_year": 2020}
+  ]
+}

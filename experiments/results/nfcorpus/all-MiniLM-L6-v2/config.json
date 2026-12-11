@@ -1,0 +1,19 @@
+{
+  "dataset": "nfcorpus",
+  "documents": 3633,
+  "queries": 323,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "max_seq_length": null,
+  "candidates": 100,
+  "rrf_k": 60,
+  "cutoff": 10,
+  "bm25": "rank_bm25 BM25Okapi (k1=1.5, b=0.75)",
+  "timings_s": {
+    "BM25 index (s)": 0.7,
+    "Dense index (s)": 236.6
+  },
+  "wilcoxon_ndcg": {
+    "Hybrid vs BM25": 0.0002,
+    "Hybrid vs Dense": 0.0597
+  }
+}

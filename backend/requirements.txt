@@ -1,0 +1,8 @@
+# Core app dependencies
+Flask>=3.0,<4
+Flask-Cors>=4.0,<7
+python-dotenv>=1.0,<2
+requests>=2.31,<3
+pypdf>=4.0,<7       # PDF text extraction (Phase 3)
+truststore>=0.9   # verify HTTPS with the operating system certificate store
+pytest>=8.0,<9

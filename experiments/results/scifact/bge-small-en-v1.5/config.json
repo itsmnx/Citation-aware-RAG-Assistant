@@ -1,0 +1,19 @@
+{
+  "dataset": "scifact",
+  "documents": 5183,
+  "queries": 300,
+  "model": "BAAI/bge-small-en-v1.5",
+  "max_seq_length": null,
+  "candidates": 100,
+  "rrf_k": 60,
+  "cutoff": 10,
+  "bm25": "rank_bm25 BM25Okapi (k1=1.5, b=0.75)",
+  "timings_s": {
+    "BM25 index (s)": 0.6,
+    "Dense index (s)": 1008.4
+  },
+  "wilcoxon_ndcg": {
+    "Hybrid vs BM25": 0.0,
+    "Hybrid vs Dense": 0.8108
+  }
+}

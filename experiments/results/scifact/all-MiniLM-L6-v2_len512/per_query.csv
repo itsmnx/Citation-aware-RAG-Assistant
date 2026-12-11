@@ -1,0 +1,901 @@
+query_id,query,method,Recall@10,MRR@10,nDCG@10
+1,0-dimensional biomaterials show inductive properties.,BM25,0.0,0.0,0.0
+1,0-dimensional biomaterials show inductive properties.,Dense,1.0,0.2,0.38685280723454163
+1,0-dimensional biomaterials show inductive properties.,Hybrid (RRF),0.0,0.0,0.0
+3,"1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",BM25,1.0,1.0,1.0
+3,"1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",Dense,1.0,0.2,0.38685280723454163
+3,"1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",Hybrid (RRF),1.0,0.3333333333333333,0.5
+5,1/2000 in UK have abnormal PrP positivity.,BM25,1.0,1.0,1.0
+5,1/2000 in UK have abnormal PrP positivity.,Dense,1.0,0.2,0.38685280723454163
+5,1/2000 in UK have abnormal PrP positivity.,Hybrid (RRF),1.0,1.0,1.0
+13,5% of perinatal mortality is due to low birth weight.,BM25,0.0,0.0,0.0
+13,5% of perinatal mortality is due to low birth weight.,Dense,0.0,0.0,0.0
+13,5% of perinatal mortality is due to low birth weight.,Hybrid (RRF),0.0,0.0,0.0
+36,A deficiency of vitamin B12 increases blood levels of homocysteine.,BM25,0.5,0.14285714285714285,0.20438239758848611
+36,A deficiency of vitamin B12 increases blood levels of homocysteine.,Dense,1.0,0.2,0.42177340954886444
+36,A deficiency of vitamin B12 increases blood levels of homocysteine.,Hybrid (RRF),0.5,0.16666666666666666,0.21840743681816419
+42,A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.,BM25,1.0,0.5,0.6309297535714575
+42,A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.,Dense,1.0,0.3333333333333333,0.5
+42,A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+48,"A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",BM25,1.0,0.5,0.6309297535714575
+48,"A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",Dense,0.0,0.0,0.0
+48,"A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",Hybrid (RRF),1.0,0.3333333333333333,0.5
+49,ADAR1 binds to Dicer to cleave pre-miRNA.,BM25,1.0,1.0,1.0
+49,ADAR1 binds to Dicer to cleave pre-miRNA.,Dense,1.0,1.0,1.0
+49,ADAR1 binds to Dicer to cleave pre-miRNA.,Hybrid (RRF),1.0,1.0,1.0
+50,AIRE is expressed in some skin tumors.,BM25,1.0,1.0,1.0
+50,AIRE is expressed in some skin tumors.,Dense,1.0,1.0,1.0
+50,AIRE is expressed in some skin tumors.,Hybrid (RRF),1.0,1.0,1.0
+51,ALDH1 expression is associated with better breast cancer outcomes.,BM25,1.0,1.0,1.0
+51,ALDH1 expression is associated with better breast cancer outcomes.,Dense,1.0,1.0,1.0
+51,ALDH1 expression is associated with better breast cancer outcomes.,Hybrid (RRF),1.0,1.0,1.0
+53,ALDH1 expression is associated with poorer prognosis in breast cancer.,BM25,1.0,1.0,1.0
+53,ALDH1 expression is associated with poorer prognosis in breast cancer.,Dense,1.0,1.0,1.0
+53,ALDH1 expression is associated with poorer prognosis in breast cancer.,Hybrid (RRF),1.0,1.0,1.0
+54,AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.,BM25,1.0,0.14285714285714285,0.3333333333333333
+54,AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.,Dense,1.0,1.0,1.0
+54,AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+56,APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.,BM25,1.0,1.0,1.0
+56,APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.,Dense,1.0,1.0,1.0
+56,APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.,Hybrid (RRF),1.0,1.0,1.0
+57,"APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",BM25,1.0,1.0,1.0
+57,"APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",Dense,1.0,1.0,1.0
+57,"APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",Hybrid (RRF),1.0,1.0,1.0
+70,Activation of PPM1D suppresses p53 function.,BM25,1.0,1.0,1.0
+70,Activation of PPM1D suppresses p53 function.,Dense,0.0,0.0,0.0
+70,Activation of PPM1D suppresses p53 function.,Hybrid (RRF),1.0,1.0,0.7977228895450266
+72,Activator-inhibitor pairs are provided dorsally by Admpchordin.,BM25,0.0,0.0,0.0
+72,Activator-inhibitor pairs are provided dorsally by Admpchordin.,Dense,1.0,1.0,1.0
+72,Activator-inhibitor pairs are provided dorsally by Admpchordin.,Hybrid (RRF),1.0,1.0,1.0
+75,"Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.",BM25,1.0,0.5,0.6309297535714575
+75,"Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.",Dense,1.0,0.3333333333333333,0.5
+75,"Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.",Hybrid (RRF),1.0,1.0,1.0
+94,Albendazole is used to treat lymphatic filariasis.,BM25,1.0,1.0,1.0
+94,Albendazole is used to treat lymphatic filariasis.,Dense,1.0,1.0,1.0
+94,Albendazole is used to treat lymphatic filariasis.,Hybrid (RRF),1.0,1.0,1.0
+99,Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.,BM25,1.0,1.0,1.0
+99,Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.,Dense,1.0,0.5,0.6309297535714575
+99,Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.,Hybrid (RRF),1.0,1.0,1.0
+100,All hematopoietic stem cells segregate their chromosomes randomly.,BM25,1.0,1.0,1.0
+100,All hematopoietic stem cells segregate their chromosomes randomly.,Dense,1.0,0.14285714285714285,0.3333333333333333
+100,All hematopoietic stem cells segregate their chromosomes randomly.,Hybrid (RRF),1.0,0.3333333333333333,0.5
+113,Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.,BM25,1.0,1.0,1.0
+113,Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.,Dense,1.0,1.0,1.0
+113,Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.,Hybrid (RRF),1.0,1.0,1.0
+115,Anthrax spores can be disposed of easily after they are dispersed.,BM25,1.0,1.0,1.0
+115,Anthrax spores can be disposed of easily after they are dispersed.,Dense,1.0,1.0,1.0
+115,Anthrax spores can be disposed of easily after they are dispersed.,Hybrid (RRF),1.0,1.0,1.0
+118,Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile,BM25,1.0,1.0,1.0
+118,Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile,Dense,1.0,1.0,1.0
+118,Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile,Hybrid (RRF),1.0,1.0,1.0
+124,Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.,BM25,1.0,1.0,1.0
+124,Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.,Dense,1.0,1.0,1.0
+124,Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.,Hybrid (RRF),1.0,1.0,1.0
+127,Arginine 90 in p150n is important for interaction with EB1.,BM25,1.0,0.5,0.6309297535714575
+127,Arginine 90 in p150n is important for interaction with EB1.,Dense,1.0,1.0,1.0
+127,Arginine 90 in p150n is important for interaction with EB1.,Hybrid (RRF),1.0,1.0,1.0
+128,Arterioles have a larger lumen diameter than venules.,BM25,1.0,0.3333333333333333,0.5
+128,Arterioles have a larger lumen diameter than venules.,Dense,0.0,0.0,0.0
+128,Arterioles have a larger lumen diameter than venules.,Hybrid (RRF),1.0,0.14285714285714285,0.3333333333333333
+129,Articles published in open access format are less likely to be cited than traditional journals.,BM25,1.0,1.0,1.0
+129,Articles published in open access format are less likely to be cited than traditional journals.,Dense,1.0,1.0,1.0
+129,Articles published in open access format are less likely to be cited than traditional journals.,Hybrid (RRF),1.0,1.0,1.0
+130,Articles published in open access format are more likely to be cited than traditional journals.,BM25,1.0,1.0,1.0
+130,Articles published in open access format are more likely to be cited than traditional journals.,Dense,1.0,1.0,1.0
+130,Articles published in open access format are more likely to be cited than traditional journals.,Hybrid (RRF),1.0,1.0,1.0
+132,Aspirin inhibits the production of PGE2.,BM25,0.0,0.0,0.0
+132,Aspirin inhibits the production of PGE2.,Dense,0.0,0.0,0.0
+132,Aspirin inhibits the production of PGE2.,Hybrid (RRF),0.0,0.0,0.0
+133,"Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",BM25,0.4,1.0,0.44615333764087994
+133,"Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",Dense,0.6,0.5,0.5147714448836774
+133,"Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",Hybrid (RRF),0.6,1.0,0.6992148198508501
+137,Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.,BM25,1.0,1.0,1.0
+137,Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.,Dense,1.0,1.0,1.0
+137,Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.,Hybrid (RRF),1.0,1.0,1.0
+141,Auditory entrainment is strengthened when people see congruent visual and auditory information.,BM25,1.0,1.0,1.0
+141,Auditory entrainment is strengthened when people see congruent visual and auditory information.,Dense,1.0,1.0,1.0
+141,Auditory entrainment is strengthened when people see congruent visual and auditory information.,Hybrid (RRF),1.0,1.0,1.0
+142,Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,BM25,1.0,1.0,1.0
+142,Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,Dense,1.0,1.0,1.0
+142,Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,Hybrid (RRF),1.0,1.0,1.0
+143,Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,BM25,1.0,1.0,1.0
+143,Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,Dense,1.0,1.0,1.0
+143,Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,Hybrid (RRF),1.0,1.0,1.0
+146,Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.,BM25,1.0,1.0,1.0
+146,Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.,Dense,1.0,1.0,1.0
+146,Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.,Hybrid (RRF),1.0,1.0,1.0
+148,Autophagy declines in aged organisms.,BM25,1.0,1.0,1.0
+148,Autophagy declines in aged organisms.,Dense,1.0,0.5,0.6309297535714575
+148,Autophagy declines in aged organisms.,Hybrid (RRF),1.0,1.0,1.0
+163,Bariatric surgery has a positive impact on mental health.,BM25,1.0,1.0,1.0
+163,Bariatric surgery has a positive impact on mental health.,Dense,1.0,0.5,0.6309297535714575
+163,Bariatric surgery has a positive impact on mental health.,Hybrid (RRF),1.0,1.0,1.0
+171,Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).,BM25,1.0,1.0,1.0
+171,Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).,Dense,1.0,1.0,1.0
+171,Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).,Hybrid (RRF),1.0,1.0,1.0
+179,Birth-weight is positively associated with breast cancer.,BM25,0.75,1.0,0.7030861797445797
+179,Birth-weight is positively associated with breast cancer.,Dense,1.0,1.0,0.9438661545147247
+179,Birth-weight is positively associated with breast cancer.,Hybrid (RRF),0.75,1.0,0.7757386182436072
+180,Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.,BM25,1.0,1.0,1.0
+180,Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.,Dense,1.0,1.0,1.0
+180,Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.,Hybrid (RRF),1.0,1.0,1.0
+183,Bone marrow cells contribute to adult macrophage compartments.,BM25,1.0,0.125,0.31546487678572877
+183,Bone marrow cells contribute to adult macrophage compartments.,Dense,1.0,0.5,0.6309297535714575
+183,Bone marrow cells contribute to adult macrophage compartments.,Hybrid (RRF),1.0,1.0,1.0
+185,Breast cancer development is determined exclusively by genetic factors.,BM25,1.0,0.25,0.43067655807339306
+185,Breast cancer development is determined exclusively by genetic factors.,Dense,1.0,0.2,0.38685280723454163
+185,Breast cancer development is determined exclusively by genetic factors.,Hybrid (RRF),1.0,1.0,1.0
+198,CCL19 is absent within dLNs.,BM25,1.0,1.0,1.0
+198,CCL19 is absent within dLNs.,Dense,0.0,0.0,0.0
+198,CCL19 is absent within dLNs.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+208,CHEK2 is not associated with breast cancer.,BM25,1.0,1.0,1.0
+208,CHEK2 is not associated with breast cancer.,Dense,1.0,0.5,0.6309297535714575
+208,CHEK2 is not associated with breast cancer.,Hybrid (RRF),1.0,1.0,1.0
+212,CR is associated with higher methylation age.,BM25,1.0,0.2,0.38685280723454163
+212,CR is associated with higher methylation age.,Dense,1.0,0.2,0.38685280723454163
+212,CR is associated with higher methylation age.,Hybrid (RRF),1.0,0.25,0.43067655807339306
+213,CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.,BM25,1.0,0.16666666666666666,0.3562071871080222
+213,CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.,Dense,1.0,0.25,0.43067655807339306
+213,CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.,Hybrid (RRF),1.0,0.2,0.38685280723454163
+216,CX3CR1 on the Th2 cells impairs T cell survival,BM25,1.0,1.0,1.0
+216,CX3CR1 on the Th2 cells impairs T cell survival,Dense,1.0,1.0,1.0
+216,CX3CR1 on the Th2 cells impairs T cell survival,Hybrid (RRF),1.0,1.0,1.0
+217,CX3CR1 on the Th2 cells promotes T cell survival,BM25,1.0,1.0,1.0
+217,CX3CR1 on the Th2 cells promotes T cell survival,Dense,1.0,1.0,1.0
+217,CX3CR1 on the Th2 cells promotes T cell survival,Hybrid (RRF),1.0,1.0,1.0
+218,CX3CR1 on the Th2 cells promotes airway inflammation.,BM25,1.0,1.0,1.0
+218,CX3CR1 on the Th2 cells promotes airway inflammation.,Dense,1.0,1.0,1.0
+218,CX3CR1 on the Th2 cells promotes airway inflammation.,Hybrid (RRF),1.0,1.0,1.0
+219,CX3CR1 on the Th2 cells suppresses airway inflammation.,BM25,1.0,1.0,1.0
+219,CX3CR1 on the Th2 cells suppresses airway inflammation.,Dense,1.0,1.0,1.0
+219,CX3CR1 on the Th2 cells suppresses airway inflammation.,Hybrid (RRF),1.0,1.0,1.0
+230,Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.,BM25,1.0,1.0,1.0
+230,Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.,Dense,1.0,1.0,1.0
+230,Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.,Hybrid (RRF),1.0,1.0,1.0
+232,Cataract and trachoma are the primary cause of blindness in Southern Sudan.,BM25,1.0,0.5,0.6309297535714575
+232,Cataract and trachoma are the primary cause of blindness in Southern Sudan.,Dense,1.0,1.0,1.0
+232,Cataract and trachoma are the primary cause of blindness in Southern Sudan.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+233,Cell autonomous sex determination in somatic cells does not occur in Galliformes.,BM25,1.0,1.0,1.0
+233,Cell autonomous sex determination in somatic cells does not occur in Galliformes.,Dense,1.0,1.0,1.0
+233,Cell autonomous sex determination in somatic cells does not occur in Galliformes.,Hybrid (RRF),1.0,1.0,1.0
+236,Cell autonomous sex determination in somatic cells occurs in Passeriformes.,BM25,1.0,1.0,1.0
+236,Cell autonomous sex determination in somatic cells occurs in Passeriformes.,Dense,1.0,1.0,1.0
+236,Cell autonomous sex determination in somatic cells occurs in Passeriformes.,Hybrid (RRF),1.0,1.0,1.0
+237,Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.,BM25,1.0,1.0,1.0
+237,Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.,Dense,1.0,0.5,0.6309297535714575
+237,Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.,Hybrid (RRF),1.0,1.0,1.0
+238,Cells undergoing methionine restriction may activate miRNAs.,BM25,0.0,0.0,0.0
+238,Cells undergoing methionine restriction may activate miRNAs.,Dense,1.0,0.5,0.6309297535714575
+238,Cells undergoing methionine restriction may activate miRNAs.,Hybrid (RRF),1.0,0.25,0.43067655807339306
+239,Cellular aging closely links to an older appearance.,BM25,0.0,0.0,0.0
+239,Cellular aging closely links to an older appearance.,Dense,0.0,0.0,0.0
+239,Cellular aging closely links to an older appearance.,Hybrid (RRF),0.0,0.0,0.0
+248,Chenodeosycholic acid treatment increases whole-body energy expenditure.,BM25,1.0,1.0,1.0
+248,Chenodeosycholic acid treatment increases whole-body energy expenditure.,Dense,1.0,0.3333333333333333,0.5
+248,Chenodeosycholic acid treatment increases whole-body energy expenditure.,Hybrid (RRF),1.0,1.0,1.0
+249,Chenodeosycholic acid treatment reduces whole-body energy expenditure.,BM25,1.0,0.5,0.6309297535714575
+249,Chenodeosycholic acid treatment reduces whole-body energy expenditure.,Dense,1.0,0.5,0.6309297535714575
+249,Chenodeosycholic acid treatment reduces whole-body energy expenditure.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+261,"Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",BM25,0.5,0.2,0.23719771276929622
+261,"Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",Dense,0.5,0.1,0.17723928678404774
+261,"Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",Hybrid (RRF),0.5,0.2,0.23719771276929622
+268,Cold exposure increases BAT recruitment.,BM25,1.0,0.5,0.6309297535714575
+268,Cold exposure increases BAT recruitment.,Dense,1.0,0.5,0.6309297535714575
+268,Cold exposure increases BAT recruitment.,Hybrid (RRF),1.0,1.0,1.0
+269,Cold exposure reduces BAT recruitment.,BM25,1.0,0.5,0.6309297535714575
+269,Cold exposure reduces BAT recruitment.,Dense,1.0,0.5,0.6309297535714575
+269,Cold exposure reduces BAT recruitment.,Hybrid (RRF),1.0,1.0,1.0
+274,Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.,BM25,1.0,1.0,1.0
+274,Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.,Dense,1.0,1.0,1.0
+274,Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.,Hybrid (RRF),1.0,1.0,1.0
+275,Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.,BM25,0.3333333333333333,1.0,0.46927872602275644
+275,Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.,Dense,0.6666666666666666,0.5,0.5307212739772434
+275,Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.,Hybrid (RRF),0.6666666666666666,1.0,0.6508205185601091
+279,Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.,BM25,1.0,1.0,1.0
+279,Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.,Dense,1.0,1.0,1.0
+279,Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.,Hybrid (RRF),1.0,1.0,1.0
+294,Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.,BM25,1.0,1.0,1.0
+294,Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.,Dense,0.0,0.0,0.0
+294,Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.,Hybrid (RRF),1.0,0.16666666666666666,0.3562071871080222
+295,Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.,BM25,1.0,1.0,1.0
+295,Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.,Dense,1.0,1.0,1.0
+295,Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.,Hybrid (RRF),1.0,1.0,1.0
+298,Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.,BM25,1.0,1.0,1.0
+298,Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.,Dense,1.0,1.0,1.0
+298,Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.,Hybrid (RRF),1.0,1.0,1.0
+300,Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.,BM25,1.0,0.25,0.43067655807339306
+300,Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.,Dense,1.0,0.25,0.43067655807339306
+300,Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.,Hybrid (RRF),1.0,0.3333333333333333,0.5
+303,DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.,BM25,1.0,0.5,0.6309297535714575
+303,DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.,Dense,0.0,0.0,0.0
+303,DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.,Hybrid (RRF),0.0,0.0,0.0
+312,De novo assembly of sequence data has more specific contigs than unassembled sequence data.,BM25,1.0,0.14285714285714285,0.3333333333333333
+312,De novo assembly of sequence data has more specific contigs than unassembled sequence data.,Dense,0.0,0.0,0.0
+312,De novo assembly of sequence data has more specific contigs than unassembled sequence data.,Hybrid (RRF),0.0,0.0,0.0
+314,Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.,BM25,1.0,0.3333333333333333,0.5
+314,Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.,Dense,0.0,0.0,0.0
+314,Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.,Hybrid (RRF),1.0,0.3333333333333333,0.5
+324,Deleting Raptor reduces G-CSF levels.,BM25,1.0,0.2,0.38685280723454163
+324,Deleting Raptor reduces G-CSF levels.,Dense,1.0,0.3333333333333333,0.5
+324,Deleting Raptor reduces G-CSF levels.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+327,Deletion of αvβ8 does not result in a spontaneous inflammatory phenotype.,BM25,1.0,1.0,1.0
+327,Deletion of αvβ8 does not result in a spontaneous inflammatory phenotype.,Dense,1.0,1.0,1.0
+327,Deletion of αvβ8 does not result in a spontaneous inflammatory phenotype.,Hybrid (RRF),1.0,1.0,1.0
+338,Dexamethasone decreases risk of postoperative bleeding.,BM25,1.0,1.0,1.0
+338,Dexamethasone decreases risk of postoperative bleeding.,Dense,1.0,1.0,1.0
+338,Dexamethasone decreases risk of postoperative bleeding.,Hybrid (RRF),1.0,1.0,1.0
+343,Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.,BM25,1.0,0.5,0.6509209298071326
+343,Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.,Dense,1.0,1.0,0.8772153153380493
+343,Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.,Hybrid (RRF),1.0,1.0,0.9197207891481876
+350,Discrimination between the initiator and elongation tRNAs depends on the translation initiation factor IF3.,BM25,1.0,1.0,1.0
+350,Discrimination between the initiator and elongation tRNAs depends on the translation initiation factor IF3.,Dense,1.0,1.0,1.0
+350,Discrimination between the initiator and elongation tRNAs depends on the translation initiation factor IF3.,Hybrid (RRF),1.0,1.0,1.0
+354,Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.,BM25,1.0,1.0,1.0
+354,Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.,Dense,1.0,1.0,1.0
+354,Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.,Hybrid (RRF),1.0,1.0,1.0
+362,During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.,BM25,1.0,1.0,1.0
+362,During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.,Dense,1.0,1.0,1.0
+362,During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.,Hybrid (RRF),1.0,1.0,1.0
+380,Enhanced early production of inflammatory chemokines improves viral control in the lung.,BM25,1.0,1.0,1.0
+380,Enhanced early production of inflammatory chemokines improves viral control in the lung.,Dense,1.0,1.0,1.0
+380,Enhanced early production of inflammatory chemokines improves viral control in the lung.,Hybrid (RRF),1.0,1.0,1.0
+384,Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.,BM25,0.0,0.0,0.0
+384,Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.,Dense,0.0,0.0,0.0
+384,Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.,Hybrid (RRF),0.0,0.0,0.0
+385,Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.,BM25,1.0,0.3333333333333333,0.4911492931622974
+385,Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.,Dense,1.0,0.5,0.6934264036172708
+385,Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.,Hybrid (RRF),1.0,0.5,0.6934264036172708
+386,Errors in peripheral IV drug administration are most common during bolus administration and multiple-step medicine preparations.,BM25,1.0,1.0,1.0
+386,Errors in peripheral IV drug administration are most common during bolus administration and multiple-step medicine preparations.,Dense,1.0,1.0,1.0
+386,Errors in peripheral IV drug administration are most common during bolus administration and multiple-step medicine preparations.,Hybrid (RRF),1.0,1.0,1.0
+388,Ethanol stress decreases the expression of IBP in bacteria.,BM25,1.0,0.3333333333333333,0.5
+388,Ethanol stress decreases the expression of IBP in bacteria.,Dense,1.0,1.0,1.0
+388,Ethanol stress decreases the expression of IBP in bacteria.,Hybrid (RRF),1.0,1.0,1.0
+399,Exposure to fine particulate air pollution is relate to anxiety prevalence.,BM25,1.0,1.0,1.0
+399,Exposure to fine particulate air pollution is relate to anxiety prevalence.,Dense,1.0,1.0,1.0
+399,Exposure to fine particulate air pollution is relate to anxiety prevalence.,Hybrid (RRF),1.0,1.0,1.0
+410,Febrile seizures increase the threshold for development of epilepsy.,BM25,1.0,1.0,1.0
+410,Febrile seizures increase the threshold for development of epilepsy.,Dense,1.0,1.0,1.0
+410,Febrile seizures increase the threshold for development of epilepsy.,Hybrid (RRF),1.0,1.0,1.0
+411,Febrile seizures reduce the threshold for development of epilepsy.,BM25,1.0,1.0,1.0
+411,Febrile seizures reduce the threshold for development of epilepsy.,Dense,1.0,1.0,1.0
+411,Febrile seizures reduce the threshold for development of epilepsy.,Hybrid (RRF),1.0,1.0,1.0
+415,Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.,BM25,1.0,0.16666666666666666,0.3562071871080222
+415,Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.,Dense,1.0,0.1,0.2890648263178879
+415,Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.,Hybrid (RRF),1.0,0.16666666666666666,0.3562071871080222
+421,Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.,BM25,0.0,0.0,0.0
+421,Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.,Dense,0.0,0.0,0.0
+421,Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.,Hybrid (RRF),0.0,0.0,0.0
+431,FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).,BM25,0.0,0.0,0.0
+431,FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).,Dense,0.0,0.0,0.0
+431,FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).,Hybrid (RRF),0.0,0.0,0.0
+436,Free histones are degraded by a Rad53-dependent mechanism once DNA has been replicated.,BM25,1.0,1.0,1.0
+436,Free histones are degraded by a Rad53-dependent mechanism once DNA has been replicated.,Dense,1.0,1.0,1.0
+436,Free histones are degraded by a Rad53-dependent mechanism once DNA has been replicated.,Hybrid (RRF),1.0,1.0,1.0
+437,Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.,BM25,0.0,0.0,0.0
+437,Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.,Dense,0.0,0.0,0.0
+437,Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.,Hybrid (RRF),0.0,0.0,0.0
+439,Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation,BM25,1.0,0.5,0.6309297535714575
+439,Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation,Dense,1.0,1.0,1.0
+439,Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation,Hybrid (RRF),1.0,1.0,1.0
+440,Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.,BM25,1.0,0.5,0.6309297535714575
+440,Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.,Dense,1.0,1.0,1.0
+440,Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.,Hybrid (RRF),1.0,1.0,1.0
+443,GATA-3 is important for hematopoietic stem cell (HSC) function.,BM25,1.0,1.0,1.0
+443,GATA-3 is important for hematopoietic stem cell (HSC) function.,Dense,1.0,1.0,1.0
+443,GATA-3 is important for hematopoietic stem cell (HSC) function.,Hybrid (RRF),1.0,1.0,1.0
+452,Gene expression does not vary appreciably across genetically identical cells.,BM25,0.5,0.3333333333333333,0.3065735963827292
+452,Gene expression does not vary appreciably across genetically identical cells.,Dense,0.5,0.1111111111111111,0.18457569677956817
+452,Gene expression does not vary appreciably across genetically identical cells.,Hybrid (RRF),0.5,0.25,0.2640681225725909
+475,Glycolysis is one of the primary glycometabolic pathways in cells.,BM25,0.0,0.0,0.0
+475,Glycolysis is one of the primary glycometabolic pathways in cells.,Dense,0.0,0.0,0.0
+475,Glycolysis is one of the primary glycometabolic pathways in cells.,Hybrid (RRF),1.0,0.16666666666666666,0.3562071871080222
+478,Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.,BM25,1.0,0.5,0.6309297535714575
+478,Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.,Dense,1.0,1.0,1.0
+478,Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.,Hybrid (RRF),1.0,1.0,1.0
+491,HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years,BM25,1.0,1.0,1.0
+491,HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years,Dense,1.0,1.0,1.0
+491,HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years,Hybrid (RRF),1.0,1.0,1.0
+501,Headaches are not correlated with cognitive impairment.,BM25,1.0,1.0,1.0
+501,Headaches are not correlated with cognitive impairment.,Dense,1.0,1.0,1.0
+501,Headaches are not correlated with cognitive impairment.,Hybrid (RRF),1.0,1.0,1.0
+502,"Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.",BM25,0.0,0.0,0.0
+502,"Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.",Dense,0.0,0.0,0.0
+502,"Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.",Hybrid (RRF),0.0,0.0,0.0
+507,Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.,BM25,1.0,1.0,1.0
+507,Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.,Dense,1.0,0.5,0.6309297535714575
+507,Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+508,Hematopoietic Stem Cell purification reaches purity rate of up to 50%.,BM25,0.0,0.0,0.0
+508,Hematopoietic Stem Cell purification reaches purity rate of up to 50%.,Dense,0.0,0.0,0.0
+508,Hematopoietic Stem Cell purification reaches purity rate of up to 50%.,Hybrid (RRF),0.0,0.0,0.0
+513,High cardiopulmonary fitness causes increased mortality rate.,BM25,1.0,1.0,1.0
+513,High cardiopulmonary fitness causes increased mortality rate.,Dense,1.0,0.5,0.6309297535714575
+513,High cardiopulmonary fitness causes increased mortality rate.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+514,High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.,BM25,0.0,0.0,0.0
+514,High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.,Dense,1.0,1.0,1.0
+514,High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.,Hybrid (RRF),1.0,0.25,0.43067655807339306
+516,High levels of CRP reduces the risk of exacerbations in chronic obstructive pulmonary disease (COPD).,BM25,1.0,1.0,1.0
+516,High levels of CRP reduces the risk of exacerbations in chronic obstructive pulmonary disease (COPD).,Dense,1.0,1.0,1.0
+516,High levels of CRP reduces the risk of exacerbations in chronic obstructive pulmonary disease (COPD).,Hybrid (RRF),1.0,1.0,1.0
+517,High levels of copeptin decrease risk of diabetes.,BM25,0.0,0.0,0.0
+517,High levels of copeptin decrease risk of diabetes.,Dense,0.0,0.0,0.0
+517,High levels of copeptin decrease risk of diabetes.,Hybrid (RRF),0.0,0.0,0.0
+521,High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).,BM25,1.0,1.0,1.0
+521,High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).,Dense,1.0,0.5,0.6309297535714575
+521,High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).,Hybrid (RRF),1.0,1.0,1.0
+525,Histone demethylase recruitment and a transient decrease in histone methylation is necessary for ligand-dependent induction of transcription by nuclear receptors.,BM25,1.0,1.0,1.0
+525,Histone demethylase recruitment and a transient decrease in histone methylation is necessary for ligand-dependent induction of transcription by nuclear receptors.,Dense,1.0,1.0,1.0
+525,Histone demethylase recruitment and a transient decrease in histone methylation is necessary for ligand-dependent induction of transcription by nuclear receptors.,Hybrid (RRF),1.0,1.0,1.0
+527,Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress.,BM25,1.0,0.5,0.6309297535714575
+527,Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress.,Dense,0.0,0.0,0.0
+527,Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress.,Hybrid (RRF),1.0,0.3333333333333333,0.5
+528,Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.,BM25,1.0,1.0,1.0
+528,Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.,Dense,1.0,1.0,1.0
+528,Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.,Hybrid (RRF),1.0,1.0,1.0
+532,Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.,BM25,1.0,1.0,1.0
+532,Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.,Dense,1.0,1.0,1.0
+532,Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.,Hybrid (RRF),1.0,1.0,1.0
+533,Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.,BM25,1.0,1.0,1.0
+533,Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.,Dense,1.0,1.0,1.0
+533,Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.,Hybrid (RRF),1.0,1.0,1.0
+535,Hypertension is frequently observed in type 1 diabetes patients.,BM25,0.0,0.0,0.0
+535,Hypertension is frequently observed in type 1 diabetes patients.,Dense,1.0,0.2,0.38685280723454163
+535,Hypertension is frequently observed in type 1 diabetes patients.,Hybrid (RRF),0.0,0.0,0.0
+536,Hypocretin neurones induce panicprone state in rats.,BM25,1.0,1.0,1.0
+536,Hypocretin neurones induce panicprone state in rats.,Dense,1.0,1.0,1.0
+536,Hypocretin neurones induce panicprone state in rats.,Hybrid (RRF),1.0,1.0,1.0
+539,Hypoglycemia increases the risk of dementia.,BM25,1.0,1.0,1.0
+539,Hypoglycemia increases the risk of dementia.,Dense,1.0,1.0,1.0
+539,Hypoglycemia increases the risk of dementia.,Hybrid (RRF),1.0,1.0,1.0
+540,Hypothalamic glutamate neurotransmission is crucial to energy balance.,BM25,0.5,0.16666666666666666,0.21840743681816419
+540,Hypothalamic glutamate neurotransmission is crucial to energy balance.,Dense,0.5,0.2,0.23719771276929622
+540,Hypothalamic glutamate neurotransmission is crucial to energy balance.,Hybrid (RRF),0.5,0.3333333333333333,0.3065735963827292
+544,IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.,BM25,0.0,0.0,0.0
+544,IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.,Dense,1.0,0.5,0.6309297535714575
+544,IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.,Hybrid (RRF),1.0,0.14285714285714285,0.3333333333333333
+549,IRG1 has antiviral effects against neurotropic viruses.,BM25,1.0,1.0,1.0
+549,IRG1 has antiviral effects against neurotropic viruses.,Dense,1.0,1.0,1.0
+549,IRG1 has antiviral effects against neurotropic viruses.,Hybrid (RRF),1.0,1.0,1.0
+551,ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).,BM25,1.0,0.2,0.38685280723454163
+551,ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).,Dense,1.0,0.5,0.6309297535714575
+551,ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).,Hybrid (RRF),1.0,0.3333333333333333,0.5
+552,IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.,BM25,1.0,1.0,1.0
+552,IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.,Dense,1.0,1.0,1.0
+552,IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.,Hybrid (RRF),1.0,1.0,1.0
+554,Immune complex triggered cell death leads to extracellular release of neutrophil protein HMGB1.,BM25,1.0,0.14285714285714285,0.3333333333333333
+554,Immune complex triggered cell death leads to extracellular release of neutrophil protein HMGB1.,Dense,0.0,0.0,0.0
+554,Immune complex triggered cell death leads to extracellular release of neutrophil protein HMGB1.,Hybrid (RRF),1.0,0.2,0.38685280723454163
+560,Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.,BM25,0.0,0.0,0.0
+560,Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.,Dense,0.0,0.0,0.0
+560,Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.,Hybrid (RRF),0.0,0.0,0.0
+569,"In adult tissue, most T cells are memory T cells.",BM25,1.0,1.0,1.0
+569,"In adult tissue, most T cells are memory T cells.",Dense,1.0,0.25,0.43067655807339306
+569,"In adult tissue, most T cells are memory T cells.",Hybrid (RRF),1.0,0.5,0.6309297535714575
+575,"In domesticated populations of Saccharomyces cerevisiae, whole chromosome aneuploidy is very uncommon.",BM25,0.0,0.0,0.0
+575,"In domesticated populations of Saccharomyces cerevisiae, whole chromosome aneuploidy is very uncommon.",Dense,1.0,1.0,1.0
+575,"In domesticated populations of Saccharomyces cerevisiae, whole chromosome aneuploidy is very uncommon.",Hybrid (RRF),1.0,0.3333333333333333,0.5
+577,"In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",BM25,0.0,0.0,0.0
+577,"In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",Dense,1.0,0.25,0.43067655807339306
+577,"In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",Hybrid (RRF),0.0,0.0,0.0
+578,"In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",BM25,1.0,1.0,1.0
+578,"In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",Dense,1.0,1.0,1.0
+578,"In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",Hybrid (RRF),1.0,1.0,1.0
+587,"In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.",BM25,1.0,0.16666666666666666,0.3562071871080222
+587,"In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.",Dense,0.0,0.0,0.0
+587,"In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.",Hybrid (RRF),1.0,0.3333333333333333,0.5
+589,"In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",BM25,1.0,1.0,1.0
+589,"In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",Dense,1.0,1.0,1.0
+589,"In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",Hybrid (RRF),1.0,1.0,1.0
+593,Incidence of heart failure decreased by 10% in women since 1979.,BM25,1.0,1.0,1.0
+593,Incidence of heart failure decreased by 10% in women since 1979.,Dense,1.0,1.0,1.0
+593,Incidence of heart failure decreased by 10% in women since 1979.,Hybrid (RRF),1.0,1.0,1.0
+597,Incidence rates of cervical cancer have decreased.,BM25,1.0,1.0,0.9217868789962071
+597,Incidence rates of cervical cancer have decreased.,Dense,1.0,0.3333333333333333,0.5833416105149332
+597,Incidence rates of cervical cancer have decreased.,Hybrid (RRF),1.0,1.0,0.8385465274895063
+598,Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.,BM25,1.0,0.16666666666666666,0.3562071871080222
+598,Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.,Dense,1.0,0.16666666666666666,0.3562071871080222
+598,Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.,Hybrid (RRF),1.0,0.16666666666666666,0.3562071871080222
+613,Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.,BM25,1.0,1.0,1.0
+613,Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.,Dense,1.0,1.0,1.0
+613,Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.,Hybrid (RRF),1.0,1.0,1.0
+619,Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.,BM25,0.5,0.25,0.2640681225725909
+619,Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.,Dense,0.0,0.0,0.0
+619,Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.,Hybrid (RRF),0.5,0.5,0.38685280723454163
+623,Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.,BM25,0.0,0.0,0.0
+623,Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.,Dense,0.0,0.0,0.0
+623,Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.,Hybrid (RRF),0.0,0.0,0.0
+628,Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.,BM25,1.0,0.5,0.6309297535714575
+628,Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.,Dense,1.0,0.3333333333333333,0.5
+628,Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+636,"Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",BM25,1.0,0.3333333333333333,0.5
+636,"Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",Dense,1.0,1.0,1.0
+636,"Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",Hybrid (RRF),1.0,1.0,1.0
+637,Input from  mental and physical health care professionals is effective at decreasing homelessness.,BM25,1.0,0.1111111111111111,0.3010299956639812
+637,Input from  mental and physical health care professionals is effective at decreasing homelessness.,Dense,1.0,0.25,0.43067655807339306
+637,Input from  mental and physical health care professionals is effective at decreasing homelessness.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+641,Insomnia can be effectively treated with cognitive behavioral therapy.,BM25,1.0,1.0,0.7977228895450266
+641,Insomnia can be effectively treated with cognitive behavioral therapy.,Dense,1.0,1.0,0.8315546295836225
+641,Insomnia can be effectively treated with cognitive behavioral therapy.,Hybrid (RRF),1.0,1.0,0.8315546295836225
+644,Insulin increases risk of severe kidney failure.,BM25,1.0,0.5,0.6309297535714575
+644,Insulin increases risk of severe kidney failure.,Dense,0.0,0.0,0.0
+644,Insulin increases risk of severe kidney failure.,Hybrid (RRF),1.0,0.2,0.38685280723454163
+649,Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance,BM25,1.0,1.0,1.0
+649,Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance,Dense,1.0,1.0,1.0
+649,Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance,Hybrid (RRF),1.0,1.0,1.0
+659,Ivermectin is used to treat lymphatic filariasis.,BM25,1.0,1.0,1.0
+659,Ivermectin is used to treat lymphatic filariasis.,Dense,1.0,1.0,1.0
+659,Ivermectin is used to treat lymphatic filariasis.,Hybrid (RRF),1.0,1.0,1.0
+660,Ivermectin is used to treat onchocerciasis.,BM25,1.0,1.0,1.0
+660,Ivermectin is used to treat onchocerciasis.,Dense,0.0,0.0,0.0
+660,Ivermectin is used to treat onchocerciasis.,Hybrid (RRF),1.0,0.16666666666666666,0.3562071871080222
+674,LDL cholesterol has no involvement in the development of cardiovascular disease.,BM25,1.0,1.0,1.0
+674,LDL cholesterol has no involvement in the development of cardiovascular disease.,Dense,1.0,0.25,0.43067655807339306
+674,LDL cholesterol has no involvement in the development of cardiovascular disease.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+684,Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.,BM25,1.0,1.0,1.0
+684,Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.,Dense,1.0,0.5,0.6309297535714575
+684,Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.,Hybrid (RRF),1.0,1.0,1.0
+690,Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.,BM25,1.0,0.5,0.6309297535714575
+690,Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.,Dense,0.0,0.0,0.0
+690,Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.,Hybrid (RRF),1.0,0.1,0.2890648263178879
+691,Leukemia associated Rho guanine nucleotide-exchange factor represses RhoA in response to SRC activation.,BM25,1.0,1.0,1.0
+691,Leukemia associated Rho guanine nucleotide-exchange factor represses RhoA in response to SRC activation.,Dense,1.0,0.2,0.38685280723454163
+691,Leukemia associated Rho guanine nucleotide-exchange factor represses RhoA in response to SRC activation.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+692,Leuko-increased blood increases infectious complications in red blood cell transfusion.,BM25,1.0,0.5,0.6309297535714575
+692,Leuko-increased blood increases infectious complications in red blood cell transfusion.,Dense,1.0,1.0,1.0
+692,Leuko-increased blood increases infectious complications in red blood cell transfusion.,Hybrid (RRF),1.0,1.0,1.0
+693,Leuko-reduced blood reduces infectious complications in red blood cell transfusion.,BM25,1.0,1.0,1.0
+693,Leuko-reduced blood reduces infectious complications in red blood cell transfusion.,Dense,1.0,1.0,1.0
+693,Leuko-reduced blood reduces infectious complications in red blood cell transfusion.,Hybrid (RRF),1.0,1.0,1.0
+700,Localization of PIN1 in the Arabidopsis embryo does not require VPS9a,BM25,1.0,0.5,0.6309297535714575
+700,Localization of PIN1 in the Arabidopsis embryo does not require VPS9a,Dense,1.0,0.5,0.6309297535714575
+700,Localization of PIN1 in the Arabidopsis embryo does not require VPS9a,Hybrid (RRF),1.0,0.5,0.6309297535714575
+702,Localization of PIN1 in the roots of Arabidopsis does not require VPS9a,BM25,1.0,0.3333333333333333,0.5
+702,Localization of PIN1 in the roots of Arabidopsis does not require VPS9a,Dense,1.0,0.5,0.6309297535714575
+702,Localization of PIN1 in the roots of Arabidopsis does not require VPS9a,Hybrid (RRF),1.0,0.5,0.6309297535714575
+715,Low expression of miR7a does represses target genes and exerts a biological function in ovaries.,BM25,0.0,0.0,0.0
+715,Low expression of miR7a does represses target genes and exerts a biological function in ovaries.,Dense,0.0,0.0,0.0
+715,Low expression of miR7a does represses target genes and exerts a biological function in ovaries.,Hybrid (RRF),1.0,0.16666666666666666,0.3562071871080222
+716,Low expression of miR7a exerts a biological function in testis.,BM25,0.0,0.0,0.0
+716,Low expression of miR7a exerts a biological function in testis.,Dense,0.0,0.0,0.0
+716,Low expression of miR7a exerts a biological function in testis.,Hybrid (RRF),0.0,0.0,0.0
+718,Low nucleosome occupancy correlates with low methylation levels across species.,BM25,1.0,1.0,1.0
+718,Low nucleosome occupancy correlates with low methylation levels across species.,Dense,1.0,1.0,1.0
+718,Low nucleosome occupancy correlates with low methylation levels across species.,Hybrid (RRF),1.0,1.0,1.0
+721,Lupus-prone mice infected with curliproducing bacteria have higher autoantibody titers compared to controls.,BM25,1.0,1.0,1.0
+721,Lupus-prone mice infected with curliproducing bacteria have higher autoantibody titers compared to controls.,Dense,1.0,1.0,1.0
+721,Lupus-prone mice infected with curliproducing bacteria have higher autoantibody titers compared to controls.,Hybrid (RRF),1.0,1.0,1.0
+723,Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.,BM25,1.0,1.0,1.0
+723,Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.,Dense,1.0,1.0,1.0
+723,Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.,Hybrid (RRF),1.0,1.0,1.0
+727,Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.,BM25,1.0,0.5,0.6309297535714575
+727,Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.,Dense,1.0,0.25,0.43067655807339306
+727,Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+728,Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.,BM25,1.0,0.5,0.6052602440527057
+728,Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.,Dense,1.0,0.5,0.6509209298071326
+728,Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.,Hybrid (RRF),1.0,0.5,0.6934264036172708
+729,Lymphadenopathy is observed in knockin mouse lacking the SHP-2 MAPK pathway.,BM25,1.0,0.5,0.6309297535714575
+729,Lymphadenopathy is observed in knockin mouse lacking the SHP-2 MAPK pathway.,Dense,1.0,1.0,1.0
+729,Lymphadenopathy is observed in knockin mouse lacking the SHP-2 MAPK pathway.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+742,Macrolides have no protective effect against myocardial infarction.,BM25,1.0,1.0,1.0
+742,Macrolides have no protective effect against myocardial infarction.,Dense,1.0,0.25,0.43067655807339306
+742,Macrolides have no protective effect against myocardial infarction.,Hybrid (RRF),1.0,1.0,1.0
+743,Macrolides protect against myocardial infarction.,BM25,1.0,1.0,1.0
+743,Macrolides protect against myocardial infarction.,Dense,0.0,0.0,0.0
+743,Macrolides protect against myocardial infarction.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+744,Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.,BM25,1.0,0.5,0.6309297535714575
+744,Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.,Dense,1.0,0.3333333333333333,0.5
+744,Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+756,Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.,BM25,1.0,0.125,0.31546487678572877
+756,Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.,Dense,1.0,0.3333333333333333,0.5
+756,Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.,Hybrid (RRF),1.0,0.25,0.43067655807339306
+759,Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.,BM25,1.0,1.0,1.0
+759,Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.,Dense,1.0,1.0,1.0
+759,Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.,Hybrid (RRF),1.0,1.0,1.0
+768,Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).,BM25,1.0,0.25,0.43067655807339306
+768,Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).,Dense,0.0,0.0,0.0
+768,Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).,Hybrid (RRF),1.0,0.3333333333333333,0.5
+770,Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.,BM25,1.0,1.0,1.0
+770,Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.,Dense,1.0,1.0,1.0
+770,Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.,Hybrid (RRF),1.0,1.0,1.0
+775,Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).,BM25,0.0,0.0,0.0
+775,Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).,Dense,0.0,0.0,0.0
+775,Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).,Hybrid (RRF),0.0,0.0,0.0
+781,Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.,BM25,1.0,0.5,0.6309297535714575
+781,Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.,Dense,1.0,0.5,0.6309297535714575
+781,Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+783,Mice without IFN-γ or its receptor are resistant to EAM induced with α-MyHC/CFA.,BM25,0.0,0.0,0.0
+783,Mice without IFN-γ or its receptor are resistant to EAM induced with α-MyHC/CFA.,Dense,1.0,0.16666666666666666,0.3562071871080222
+783,Mice without IFN-γ or its receptor are resistant to EAM induced with α-MyHC/CFA.,Hybrid (RRF),1.0,0.14285714285714285,0.3333333333333333
+784,MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis,BM25,1.0,0.3333333333333333,0.5
+784,MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis,Dense,1.0,0.5,0.6309297535714575
+784,MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis,Hybrid (RRF),1.0,1.0,1.0
+785,Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.,BM25,1.0,0.5,0.6309297535714575
+785,Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.,Dense,0.0,0.0,0.0
+785,Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.,Hybrid (RRF),1.0,0.16666666666666666,0.3562071871080222
+793,Mitochondria are uninvolved in apoptosis.,BM25,1.0,1.0,1.0
+793,Mitochondria are uninvolved in apoptosis.,Dense,1.0,1.0,1.0
+793,Mitochondria are uninvolved in apoptosis.,Hybrid (RRF),1.0,1.0,1.0
+800,Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.,BM25,0.0,0.0,0.0
+800,Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.,Dense,1.0,0.5,0.6309297535714575
+800,Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.,Hybrid (RRF),0.0,0.0,0.0
+805,Monoclonal antibody targeting of N-cadherin inhibits metastasis.,BM25,1.0,1.0,1.0
+805,Monoclonal antibody targeting of N-cadherin inhibits metastasis.,Dense,1.0,1.0,1.0
+805,Monoclonal antibody targeting of N-cadherin inhibits metastasis.,Hybrid (RRF),1.0,1.0,1.0
+808,Most termination events in Okazaki fragments are sequence specific.,BM25,1.0,1.0,1.0
+808,Most termination events in Okazaki fragments are sequence specific.,Dense,1.0,1.0,1.0
+808,Most termination events in Okazaki fragments are sequence specific.,Hybrid (RRF),1.0,1.0,1.0
+811,Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.,BM25,1.0,1.0,1.0
+811,Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.,Dense,1.0,1.0,1.0
+811,Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.,Hybrid (RRF),1.0,1.0,1.0
+814,"Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",BM25,1.0,1.0,1.0
+814,"Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",Dense,1.0,1.0,1.0
+814,"Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",Hybrid (RRF),1.0,1.0,1.0
+820,N-terminal cleavage increases success identifying transcription start sites.,BM25,0.0,0.0,0.0
+820,N-terminal cleavage increases success identifying transcription start sites.,Dense,0.0,0.0,0.0
+820,N-terminal cleavage increases success identifying transcription start sites.,Hybrid (RRF),0.0,0.0,0.0
+821,N-terminal cleavage reduces success identifying transcription start sites.,BM25,0.0,0.0,0.0
+821,N-terminal cleavage reduces success identifying transcription start sites.,Dense,0.0,0.0,0.0
+821,N-terminal cleavage reduces success identifying transcription start sites.,Hybrid (RRF),0.0,0.0,0.0
+823,N348I mutations cause resistance to zidovudine (AZT).,BM25,1.0,1.0,1.0
+823,N348I mutations cause resistance to zidovudine (AZT).,Dense,1.0,1.0,1.0
+823,N348I mutations cause resistance to zidovudine (AZT).,Hybrid (RRF),1.0,1.0,1.0
+830,NF2 (Merlin) causes phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila by activating LATS1/2 kinases.,BM25,1.0,0.2,0.38685280723454163
+830,NF2 (Merlin) causes phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila by activating LATS1/2 kinases.,Dense,0.0,0.0,0.0
+830,NF2 (Merlin) causes phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila by activating LATS1/2 kinases.,Hybrid (RRF),1.0,0.14285714285714285,0.3333333333333333
+831,NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.,BM25,0.0,0.0,0.0
+831,NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.,Dense,0.0,0.0,0.0
+831,NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.,Hybrid (RRF),0.0,0.0,0.0
+832,NFAT4 activation requires IP3R-mediated Ca2+ mobilization.,BM25,1.0,1.0,1.0
+832,NFAT4 activation requires IP3R-mediated Ca2+ mobilization.,Dense,1.0,1.0,1.0
+832,NFAT4 activation requires IP3R-mediated Ca2+ mobilization.,Hybrid (RRF),1.0,1.0,1.0
+834,NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.,BM25,0.0,0.0,0.0
+834,NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.,Dense,0.0,0.0,0.0
+834,NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.,Hybrid (RRF),0.0,0.0,0.0
+837,NR5A2 is important in development of endometrial tissues.,BM25,1.0,1.0,1.0
+837,NR5A2 is important in development of endometrial tissues.,Dense,1.0,1.0,1.0
+837,NR5A2 is important in development of endometrial tissues.,Hybrid (RRF),1.0,1.0,1.0
+839,Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.,BM25,1.0,1.0,1.0
+839,Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.,Dense,1.0,0.25,0.43067655807339306
+839,Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.,Hybrid (RRF),1.0,1.0,1.0
+845,Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.,BM25,1.0,1.0,1.0
+845,Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.,Dense,1.0,0.25,0.43067655807339306
+845,Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+847,New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.,BM25,1.0,1.0,1.0
+847,New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.,Dense,1.0,1.0,1.0
+847,New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.,Hybrid (RRF),1.0,1.0,1.0
+852,Non-invasive ventilation use should be decreased if there is inadequate response to conventional treatment.,BM25,1.0,1.0,1.0
+852,Non-invasive ventilation use should be decreased if there is inadequate response to conventional treatment.,Dense,1.0,0.5,0.6309297535714575
+852,Non-invasive ventilation use should be decreased if there is inadequate response to conventional treatment.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+859,Normal expression of RUNX1 has tumor-promoting effects.,BM25,1.0,0.5,0.6309297535714575
+859,Normal expression of RUNX1 has tumor-promoting effects.,Dense,1.0,0.5,0.6309297535714575
+859,Normal expression of RUNX1 has tumor-promoting effects.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+870,Obesity decreases life quality.,BM25,0.0,0.0,0.0
+870,Obesity decreases life quality.,Dense,0.0,0.0,0.0
+870,Obesity decreases life quality.,Hybrid (RRF),0.0,0.0,0.0
+873,Obesity is determined solely by environmental factors.,BM25,0.2,0.125,0.10699313236726378
+873,Obesity is determined solely by environmental factors.,Dense,0.4,0.3333333333333333,0.2826335043946801
+873,Obesity is determined solely by environmental factors.,Hybrid (RRF),0.6,1.0,0.5730249097309823
+879,Occupancy of ribosomes by IncRNAs do not make functional peptides.,BM25,1.0,1.0,1.0
+879,Occupancy of ribosomes by IncRNAs do not make functional peptides.,Dense,1.0,1.0,1.0
+879,Occupancy of ribosomes by IncRNAs do not make functional peptides.,Hybrid (RRF),1.0,1.0,1.0
+880,Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs,BM25,1.0,1.0,1.0
+880,Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs,Dense,1.0,0.5,0.6309297535714575
+880,Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs,Hybrid (RRF),1.0,1.0,1.0
+882,Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.,BM25,1.0,1.0,1.0
+882,Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.,Dense,1.0,1.0,1.0
+882,Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.,Hybrid (RRF),1.0,1.0,1.0
+887,Only a minority of cells survive development after differentiation into stress-resistant spores.,BM25,0.0,0.0,0.0
+887,Only a minority of cells survive development after differentiation into stress-resistant spores.,Dense,0.0,0.0,0.0
+887,Only a minority of cells survive development after differentiation into stress-resistant spores.,Hybrid (RRF),0.0,0.0,0.0
+903,PD-1 triggering on monocytes reduces IL-10 production by monocytes.,BM25,1.0,1.0,1.0
+903,PD-1 triggering on monocytes reduces IL-10 production by monocytes.,Dense,1.0,1.0,1.0
+903,PD-1 triggering on monocytes reduces IL-10 production by monocytes.,Hybrid (RRF),1.0,1.0,1.0
+904,PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.,BM25,1.0,1.0,1.0
+904,PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.,Dense,1.0,1.0,1.0
+904,PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.,Hybrid (RRF),1.0,1.0,1.0
+907,PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.,BM25,1.0,1.0,1.0
+907,PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.,Dense,1.0,1.0,1.0
+907,PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.,Hybrid (RRF),1.0,1.0,1.0
+911,PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.,BM25,1.0,1.0,1.0
+911,PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.,Dense,1.0,1.0,1.0
+911,PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.,Hybrid (RRF),1.0,1.0,1.0
+913,PPAR-RXRs are inhibited by PPAR ligands.,BM25,0.0,0.0,0.0
+913,PPAR-RXRs are inhibited by PPAR ligands.,Dense,1.0,0.3333333333333333,0.5
+913,PPAR-RXRs are inhibited by PPAR ligands.,Hybrid (RRF),0.0,0.0,0.0
+914,PPAR-RXRs can be activated by PPAR ligands.,BM25,0.0,0.0,0.0
+914,PPAR-RXRs can be activated by PPAR ligands.,Dense,1.0,0.3333333333333333,0.5
+914,PPAR-RXRs can be activated by PPAR ligands.,Hybrid (RRF),0.0,0.0,0.0
+921,Participating in six months of physical activity improves cognitive functioning.,BM25,1.0,0.5,0.6309297535714575
+921,Participating in six months of physical activity improves cognitive functioning.,Dense,1.0,1.0,1.0
+921,Participating in six months of physical activity improves cognitive functioning.,Hybrid (RRF),1.0,1.0,1.0
+922,Patients in stable partnerships have a faster progression from HIV to AIDS.,BM25,1.0,1.0,1.0
+922,Patients in stable partnerships have a faster progression from HIV to AIDS.,Dense,1.0,1.0,1.0
+922,Patients in stable partnerships have a faster progression from HIV to AIDS.,Hybrid (RRF),1.0,1.0,1.0
+936,Peroxynitrite is required for nitration of TCR/CD8.,BM25,1.0,1.0,1.0
+936,Peroxynitrite is required for nitration of TCR/CD8.,Dense,1.0,1.0,1.0
+936,Peroxynitrite is required for nitration of TCR/CD8.,Hybrid (RRF),1.0,1.0,1.0
+956,Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.,BM25,1.0,0.3333333333333333,0.5
+956,Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.,Dense,1.0,1.0,1.0
+956,Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.,Hybrid (RRF),1.0,1.0,1.0
+957,Podocytes are motile and migrate in the presence of injury.,BM25,1.0,0.5,0.6309297535714575
+957,Podocytes are motile and migrate in the presence of injury.,Dense,1.0,0.5,0.6309297535714575
+957,Podocytes are motile and migrate in the presence of injury.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+960,Polymeal nutrition reduces cardiovascular mortality.,BM25,1.0,1.0,1.0
+960,Polymeal nutrition reduces cardiovascular mortality.,Dense,1.0,1.0,1.0
+960,Polymeal nutrition reduces cardiovascular mortality.,Hybrid (RRF),1.0,1.0,1.0
+967,Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.,BM25,1.0,1.0,0.9197207891481876
+967,Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.,Dense,1.0,1.0,0.9197207891481876
+967,Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.,Hybrid (RRF),1.0,1.0,1.0
+971,Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.,BM25,1.0,0.3333333333333333,0.6533933590057491
+971,Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.,Dense,0.75,0.5,0.592512031964586
+971,Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.,Hybrid (RRF),1.0,0.3333333333333333,0.6374883738653385
+975,Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.,BM25,0.0,0.0,0.0
+975,Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.,Dense,0.0,0.0,0.0
+975,Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.,Hybrid (RRF),0.0,0.0,0.0
+982,Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.,BM25,1.0,1.0,1.0
+982,Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.,Dense,1.0,1.0,1.0
+982,Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.,Hybrid (RRF),1.0,1.0,1.0
+985,Pseudogene PTENP1 regulates the expression of PTEN by functioning as an miRNA decoy.,BM25,1.0,1.0,1.0
+985,Pseudogene PTENP1 regulates the expression of PTEN by functioning as an miRNA decoy.,Dense,1.0,1.0,1.0
+985,Pseudogene PTENP1 regulates the expression of PTEN by functioning as an miRNA decoy.,Hybrid (RRF),1.0,1.0,1.0
+993,Pyridostatin destabilizes the G - quadruplex in the telomeric region.,BM25,1.0,1.0,1.0
+993,Pyridostatin destabilizes the G - quadruplex in the telomeric region.,Dense,1.0,0.5,0.6309297535714575
+993,Pyridostatin destabilizes the G - quadruplex in the telomeric region.,Hybrid (RRF),1.0,1.0,1.0
+1012,Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.,BM25,1.0,1.0,1.0
+1012,Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.,Dense,1.0,1.0,1.0
+1012,Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.,Hybrid (RRF),1.0,1.0,1.0
+1014,Rapamycin decreases the concentration of triacylglycerols in fruit flies.,BM25,1.0,1.0,1.0
+1014,Rapamycin decreases the concentration of triacylglycerols in fruit flies.,Dense,1.0,1.0,1.0
+1014,Rapamycin decreases the concentration of triacylglycerols in fruit flies.,Hybrid (RRF),1.0,1.0,1.0
+1019,Rapid phosphotransfer rates govern fidelity in two component systems,BM25,1.0,0.5,0.6309297535714575
+1019,Rapid phosphotransfer rates govern fidelity in two component systems,Dense,1.0,0.14285714285714285,0.3333333333333333
+1019,Rapid phosphotransfer rates govern fidelity in two component systems,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1020,Rapid up-regulation and higher basal expression of interferon-induced genes increase survival of granule cell neurons that are infected by West Nile virus.,BM25,1.0,0.5,0.6309297535714575
+1020,Rapid up-regulation and higher basal expression of interferon-induced genes increase survival of granule cell neurons that are infected by West Nile virus.,Dense,1.0,0.5,0.6309297535714575
+1020,Rapid up-regulation and higher basal expression of interferon-induced genes increase survival of granule cell neurons that are infected by West Nile virus.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1021,Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.,BM25,1.0,0.5,0.6309297535714575
+1021,Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.,Dense,1.0,0.5,0.6309297535714575
+1021,Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1024,Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.,BM25,1.0,1.0,1.0
+1024,Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.,Dense,0.0,0.0,0.0
+1024,Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.,Hybrid (RRF),1.0,0.25,0.43067655807339306
+1029,Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.,BM25,1.0,1.0,0.9066276098484507
+1029,Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.,Dense,1.0,1.0,0.9674679834891693
+1029,Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.,Hybrid (RRF),1.0,1.0,0.9674679834891693
+1041,Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.,BM25,1.0,0.25,0.44130740935663865
+1041,Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.,Dense,0.5,0.1,0.17723928678404774
+1041,Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.,Hybrid (RRF),1.0,0.14285714285714285,0.3889580943680543
+1049,Ribosomopathies have a low degree of cell and tissue specific pathology.,BM25,0.0,0.0,0.0
+1049,Ribosomopathies have a low degree of cell and tissue specific pathology.,Dense,0.0,0.0,0.0
+1049,Ribosomopathies have a low degree of cell and tissue specific pathology.,Hybrid (RRF),0.0,0.0,0.0
+1062,S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.,BM25,1.0,1.0,1.0
+1062,S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.,Dense,1.0,1.0,1.0
+1062,S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.,Hybrid (RRF),1.0,1.0,1.0
+1086,Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.,BM25,1.0,1.0,1.0
+1086,Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.,Dense,1.0,1.0,1.0
+1086,Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.,Hybrid (RRF),1.0,1.0,1.0
+1088,Silencing of Bcl2 is important for the maintenance and progression of tumors.,BM25,0.0,0.0,0.0
+1088,Silencing of Bcl2 is important for the maintenance and progression of tumors.,Dense,1.0,1.0,1.0
+1088,Silencing of Bcl2 is important for the maintenance and progression of tumors.,Hybrid (RRF),0.0,0.0,0.0
+1089,Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.,BM25,1.0,1.0,1.0
+1089,Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.,Dense,1.0,1.0,1.0
+1089,Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.,Hybrid (RRF),1.0,1.0,1.0
+1099,Statins decrease blood cholesterol.,BM25,1.0,0.5,0.6309297535714575
+1099,Statins decrease blood cholesterol.,Dense,1.0,0.2,0.38685280723454163
+1099,Statins decrease blood cholesterol.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1100,Statins increase blood cholesterol.,BM25,1.0,0.5,0.6309297535714575
+1100,Statins increase blood cholesterol.,Dense,1.0,0.2,0.38685280723454163
+1100,Statins increase blood cholesterol.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1104,Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.,BM25,1.0,1.0,1.0
+1104,Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.,Dense,1.0,1.0,1.0
+1104,Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.,Hybrid (RRF),1.0,1.0,1.0
+1107,Subcutaneous fat depots undergo extensive browning processes after cold exposure.,BM25,1.0,1.0,1.0
+1107,Subcutaneous fat depots undergo extensive browning processes after cold exposure.,Dense,1.0,0.3333333333333333,0.5
+1107,Subcutaneous fat depots undergo extensive browning processes after cold exposure.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1110,Suboptimal nutrition is not predictive of chronic disease,BM25,0.0,0.0,0.0
+1110,Suboptimal nutrition is not predictive of chronic disease,Dense,0.0,0.0,0.0
+1110,Suboptimal nutrition is not predictive of chronic disease,Hybrid (RRF),0.0,0.0,0.0
+1121,Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.,BM25,1.0,0.5,0.6309297535714575
+1121,Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.,Dense,1.0,1.0,1.0
+1121,Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.,Hybrid (RRF),1.0,1.0,1.0
+1130,T regulatory cells (tTregs) lacking αvβ8 are more adept at suppressing pathogenic T-cell responses during active inflammation.,BM25,1.0,1.0,1.0
+1130,T regulatory cells (tTregs) lacking αvβ8 are more adept at suppressing pathogenic T-cell responses during active inflammation.,Dense,1.0,1.0,1.0
+1130,T regulatory cells (tTregs) lacking αvβ8 are more adept at suppressing pathogenic T-cell responses during active inflammation.,Hybrid (RRF),1.0,1.0,1.0
+1132,TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.,BM25,0.5,0.2,0.23719771276929622
+1132,TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.,Dense,0.5,0.2,0.23719771276929622
+1132,TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.,Hybrid (RRF),0.5,0.25,0.2640681225725909
+1137,TNFAIP3 is a tumor suppressor in glioblastoma.,BM25,1.0,1.0,1.0
+1137,TNFAIP3 is a tumor suppressor in glioblastoma.,Dense,1.0,1.0,1.0
+1137,TNFAIP3 is a tumor suppressor in glioblastoma.,Hybrid (RRF),1.0,1.0,1.0
+1140,Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.,BM25,1.0,0.1111111111111111,0.3010299956639812
+1140,Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.,Dense,1.0,1.0,1.0
+1140,Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.,Hybrid (RRF),1.0,1.0,1.0
+1144,Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.,BM25,1.0,1.0,1.0
+1144,Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.,Dense,1.0,1.0,1.0
+1144,Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.,Hybrid (RRF),1.0,1.0,1.0
+1146,Teaching hospitals do not provide better care than non-teaching hospitals.,BM25,1.0,1.0,1.0
+1146,Teaching hospitals do not provide better care than non-teaching hospitals.,Dense,1.0,1.0,1.0
+1146,Teaching hospitals do not provide better care than non-teaching hospitals.,Hybrid (RRF),1.0,1.0,1.0
+1150,Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia,BM25,1.0,1.0,1.0
+1150,Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia,Dense,1.0,1.0,1.0
+1150,Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia,Hybrid (RRF),1.0,1.0,1.0
+1163,The DdrB protein from Deinococcus radiodurans is an alternative SSB.,BM25,1.0,1.0,1.0
+1163,The DdrB protein from Deinococcus radiodurans is an alternative SSB.,Dense,1.0,1.0,1.0
+1163,The DdrB protein from Deinococcus radiodurans is an alternative SSB.,Hybrid (RRF),1.0,1.0,1.0
+1175,The PPR MDA5 has two N-terminal CARD domains.,BM25,0.0,0.0,0.0
+1175,The PPR MDA5 has two N-terminal CARD domains.,Dense,0.0,0.0,0.0
+1175,The PPR MDA5 has two N-terminal CARD domains.,Hybrid (RRF),0.0,0.0,0.0
+1179,The PRR MDA5 has a central DExD/H RNA helices domain.,BM25,1.0,0.1111111111111111,0.3010299956639812
+1179,The PRR MDA5 has a central DExD/H RNA helices domain.,Dense,0.0,0.0,0.0
+1179,The PRR MDA5 has a central DExD/H RNA helices domain.,Hybrid (RRF),0.0,0.0,0.0
+1180,The PRR MDA5 is a sensor of RNA virus infection.,BM25,1.0,0.2,0.38685280723454163
+1180,The PRR MDA5 is a sensor of RNA virus infection.,Dense,0.0,0.0,0.0
+1180,The PRR MDA5 is a sensor of RNA virus infection.,Hybrid (RRF),1.0,0.25,0.43067655807339306
+1185,The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.,BM25,1.0,1.0,1.0
+1185,The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.,Dense,1.0,0.25,0.43067655807339306
+1185,The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.,Hybrid (RRF),1.0,1.0,1.0
+1187,The YAP1 and TEAD complex tanslocates into the nucleus where it interacts with transcription factors and DNA-binding proteins that modulate target gene transcription.,BM25,1.0,1.0,1.0
+1187,The YAP1 and TEAD complex tanslocates into the nucleus where it interacts with transcription factors and DNA-binding proteins that modulate target gene transcription.,Dense,1.0,0.5,0.6309297535714575
+1187,The YAP1 and TEAD complex tanslocates into the nucleus where it interacts with transcription factors and DNA-binding proteins that modulate target gene transcription.,Hybrid (RRF),1.0,1.0,1.0
+1191,The amount of publicly available DNA data doubles every 10 years.,BM25,0.0,0.0,0.0
+1191,The amount of publicly available DNA data doubles every 10 years.,Dense,1.0,0.3333333333333333,0.5
+1191,The amount of publicly available DNA data doubles every 10 years.,Hybrid (RRF),0.0,0.0,0.0
+1194,The arm density of TatAd complexes is due to structural rearrangements within Class1 TatAd complexes such as the 'charge zipper mechanism'.,BM25,1.0,0.2,0.38685280723454163
+1194,The arm density of TatAd complexes is due to structural rearrangements within Class1 TatAd complexes such as the 'charge zipper mechanism'.,Dense,1.0,1.0,1.0
+1194,The arm density of TatAd complexes is due to structural rearrangements within Class1 TatAd complexes such as the 'charge zipper mechanism'.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1196,The availability of safe places to study is effective at decreasing homelessness.,BM25,0.0,0.0,0.0
+1196,The availability of safe places to study is effective at decreasing homelessness.,Dense,1.0,0.2,0.38685280723454163
+1196,The availability of safe places to study is effective at decreasing homelessness.,Hybrid (RRF),0.0,0.0,0.0
+1197,The availability of safe places to study is not effective at decreasing homelessness.,BM25,0.0,0.0,0.0
+1197,The availability of safe places to study is not effective at decreasing homelessness.,Dense,1.0,0.2,0.38685280723454163
+1197,The availability of safe places to study is not effective at decreasing homelessness.,Hybrid (RRF),0.0,0.0,0.0
+1199,The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.,BM25,0.0,0.0,0.0
+1199,The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.,Dense,0.0,0.0,0.0
+1199,The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.,Hybrid (RRF),0.0,0.0,0.0
+1200,The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.,BM25,0.0,0.0,0.0
+1200,The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.,Dense,0.0,0.0,0.0
+1200,The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.,Hybrid (RRF),0.0,0.0,0.0
+1202,The center of the granuloma in an immune cell induces a pro-inflammatory immune response.,BM25,1.0,1.0,1.0
+1202,The center of the granuloma in an immune cell induces a pro-inflammatory immune response.,Dense,1.0,0.5,0.6309297535714575
+1202,The center of the granuloma in an immune cell induces a pro-inflammatory immune response.,Hybrid (RRF),1.0,1.0,1.0
+1204,The combination of H3K4me3 and H3K79me2 is found in quiescent hair follicle stem cells.,BM25,1.0,1.0,1.0
+1204,The combination of H3K4me3 and H3K79me2 is found in quiescent hair follicle stem cells.,Dense,1.0,1.0,1.0
+1204,The combination of H3K4me3 and H3K79me2 is found in quiescent hair follicle stem cells.,Hybrid (RRF),1.0,1.0,1.0
+1207,The composition of myosin-II isoform switches from the polarizable B isoform to the more homogenous A isoform during hematopoietic differentiation.,BM25,1.0,1.0,1.0
+1207,The composition of myosin-II isoform switches from the polarizable B isoform to the more homogenous A isoform during hematopoietic differentiation.,Dense,1.0,1.0,1.0
+1207,The composition of myosin-II isoform switches from the polarizable B isoform to the more homogenous A isoform during hematopoietic differentiation.,Hybrid (RRF),1.0,1.0,1.0
+1213,The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.,BM25,0.0,0.0,0.0
+1213,The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.,Dense,0.0,0.0,0.0
+1213,The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.,Hybrid (RRF),0.0,0.0,0.0
+1216,The extracellular domain of TMEM27 is cleaved in human beta cells.,BM25,1.0,1.0,1.0
+1216,The extracellular domain of TMEM27 is cleaved in human beta cells.,Dense,1.0,1.0,1.0
+1216,The extracellular domain of TMEM27 is cleaved in human beta cells.,Hybrid (RRF),1.0,1.0,1.0
+1221,The genomic aberrations found in matasteses are very similar to those found in the primary tumor.,BM25,0.0,0.0,0.0
+1221,The genomic aberrations found in matasteses are very similar to those found in the primary tumor.,Dense,0.0,0.0,0.0
+1221,The genomic aberrations found in matasteses are very similar to those found in the primary tumor.,Hybrid (RRF),0.0,0.0,0.0
+1225,The locus rs647161 is associated with colorectal carcinoma.,BM25,1.0,1.0,1.0
+1225,The locus rs647161 is associated with colorectal carcinoma.,Dense,1.0,1.0,1.0
+1225,The locus rs647161 is associated with colorectal carcinoma.,Hybrid (RRF),1.0,1.0,1.0
+1226,"The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",BM25,0.0,0.0,0.0
+1226,"The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",Dense,0.0,0.0,0.0
+1226,"The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",Hybrid (RRF),0.0,0.0,0.0
+1232,The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.,BM25,1.0,1.0,1.0
+1232,The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.,Dense,1.0,1.0,1.0
+1232,The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.,Hybrid (RRF),1.0,1.0,1.0
+1241,The myocardial lineage develops from cardiac progenitors of mesodermal origin.,BM25,0.0,0.0,0.0
+1241,The myocardial lineage develops from cardiac progenitors of mesodermal origin.,Dense,1.0,1.0,1.0
+1241,The myocardial lineage develops from cardiac progenitors of mesodermal origin.,Hybrid (RRF),0.0,0.0,0.0
+1245,The one-child policy has been successful in lowering population growth.,BM25,1.0,0.1,0.2890648263178879
+1245,The one-child policy has been successful in lowering population growth.,Dense,1.0,0.25,0.43067655807339306
+1245,The one-child policy has been successful in lowering population growth.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1259,The relationship between a breast cancer patient's capacity to metabolize tamoxifen and treatment outcome is dependent on the patient's genetic make-up.,BM25,1.0,0.5,0.6309297535714575
+1259,The relationship between a breast cancer patient's capacity to metabolize tamoxifen and treatment outcome is dependent on the patient's genetic make-up.,Dense,1.0,0.5,0.6309297535714575
+1259,The relationship between a breast cancer patient's capacity to metabolize tamoxifen and treatment outcome is dependent on the patient's genetic make-up.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1262,The repair of Cas9-induced double strand breaks in human DNA is error-prone.,BM25,1.0,1.0,1.0
+1262,The repair of Cas9-induced double strand breaks in human DNA is error-prone.,Dense,1.0,1.0,1.0
+1262,The repair of Cas9-induced double strand breaks in human DNA is error-prone.,Hybrid (RRF),1.0,1.0,1.0
+1266,"The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",BM25,1.0,1.0,1.0
+1266,"The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",Dense,1.0,0.5,0.6309297535714575
+1266,"The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",Hybrid (RRF),1.0,1.0,1.0
+1270,The risk of male prisoners harming themselves is ten times that of female prisoners.,BM25,1.0,1.0,1.0
+1270,The risk of male prisoners harming themselves is ten times that of female prisoners.,Dense,1.0,1.0,1.0
+1270,The risk of male prisoners harming themselves is ten times that of female prisoners.,Hybrid (RRF),1.0,1.0,1.0
+1271,The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.,BM25,1.0,1.0,1.0
+1271,The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.,Dense,1.0,1.0,1.0
+1271,The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.,Hybrid (RRF),1.0,1.0,1.0
+1272,The single flash-evoked ERG b-wave is generated by activity of ON-bipolar cells.,BM25,1.0,0.25,0.43067655807339306
+1272,The single flash-evoked ERG b-wave is generated by activity of ON-bipolar cells.,Dense,0.0,0.0,0.0
+1272,The single flash-evoked ERG b-wave is generated by activity of ON-bipolar cells.,Hybrid (RRF),1.0,0.16666666666666666,0.3562071871080222
+1273,The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.,BM25,1.0,1.0,1.0
+1273,The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.,Dense,1.0,1.0,1.0
+1273,The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.,Hybrid (RRF),1.0,1.0,1.0
+1274,The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.,BM25,1.0,1.0,0.8385465274895063
+1274,The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.,Dense,1.0,1.0,0.9325210919548239
+1274,The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.,Hybrid (RRF),1.0,0.5,0.7328286204777911
+1278,The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.,BM25,0.0,0.0,0.0
+1278,The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.,Dense,1.0,1.0,1.0
+1278,The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.,Hybrid (RRF),0.0,0.0,0.0
+1279,The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.,BM25,0.0,0.0,0.0
+1279,The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.,Dense,1.0,1.0,1.0
+1279,The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.,Hybrid (RRF),0.0,0.0,0.0
+1280,"The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.",BM25,0.0,0.0,0.0
+1280,"The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.",Dense,1.0,0.1,0.2890648263178879
+1280,"The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.",Hybrid (RRF),1.0,0.16666666666666666,0.3562071871080222
+1281,The ureABIEFGH gene cluster is induced by nickel (II) ion.,BM25,0.0,0.0,0.0
+1281,The ureABIEFGH gene cluster is induced by nickel (II) ion.,Dense,0.0,0.0,0.0
+1281,The ureABIEFGH gene cluster is induced by nickel (II) ion.,Hybrid (RRF),0.0,0.0,0.0
+1282,Therapeutic use of the drug Dapsone to treat pyoderma gangrenous is based on anecdotal evidence.,BM25,1.0,1.0,1.0
+1282,Therapeutic use of the drug Dapsone to treat pyoderma gangrenous is based on anecdotal evidence.,Dense,1.0,1.0,1.0
+1282,Therapeutic use of the drug Dapsone to treat pyoderma gangrenous is based on anecdotal evidence.,Hybrid (RRF),1.0,1.0,1.0
+1290,There is an inverse relationship between hip fractures and statin use.,BM25,1.0,1.0,1.0
+1290,There is an inverse relationship between hip fractures and statin use.,Dense,1.0,1.0,1.0
+1290,There is an inverse relationship between hip fractures and statin use.,Hybrid (RRF),1.0,1.0,1.0
+1292,There is no association between HNF4A mutations and diabetes risks.,BM25,1.0,1.0,1.0
+1292,There is no association between HNF4A mutations and diabetes risks.,Dense,1.0,1.0,1.0
+1292,There is no association between HNF4A mutations and diabetes risks.,Hybrid (RRF),1.0,1.0,1.0
+1298,Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.,BM25,1.0,1.0,1.0
+1298,Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.,Dense,1.0,1.0,1.0
+1298,Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.,Hybrid (RRF),1.0,1.0,1.0
+1303,Tirasemtiv has no effect on fast-twitch muscle.,BM25,1.0,1.0,1.0
+1303,Tirasemtiv has no effect on fast-twitch muscle.,Dense,1.0,1.0,1.0
+1303,Tirasemtiv has no effect on fast-twitch muscle.,Hybrid (RRF),1.0,1.0,1.0
+1316,Transferred UCB T cells acquire a memory-like phenotype in recipients.,BM25,0.0,0.0,0.0
+1316,Transferred UCB T cells acquire a memory-like phenotype in recipients.,Dense,0.0,0.0,0.0
+1316,Transferred UCB T cells acquire a memory-like phenotype in recipients.,Hybrid (RRF),0.0,0.0,0.0
+1319,Transplanted human glial cells can differentiate within the host animal.,BM25,1.0,0.3333333333333333,0.5
+1319,Transplanted human glial cells can differentiate within the host animal.,Dense,1.0,1.0,1.0
+1319,Transplanted human glial cells can differentiate within the host animal.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1320,Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.,BM25,1.0,1.0,1.0
+1320,Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.,Dense,1.0,1.0,1.0
+1320,Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.,Hybrid (RRF),1.0,1.0,1.0
+1332,Tumor necrosis factor alpha (TNF-α) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.,BM25,0.0,0.0,0.0
+1332,Tumor necrosis factor alpha (TNF-α) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.,Dense,0.0,0.0,0.0
+1332,Tumor necrosis factor alpha (TNF-α) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.,Hybrid (RRF),0.0,0.0,0.0
+1335,UCB T cells maintain high TCR diversity after transplantation.,BM25,1.0,1.0,1.0
+1335,UCB T cells maintain high TCR diversity after transplantation.,Dense,1.0,1.0,1.0
+1335,UCB T cells maintain high TCR diversity after transplantation.,Hybrid (RRF),1.0,1.0,1.0
+1336,UCB T cells reduce TCR diversity after transplantation.,BM25,1.0,1.0,1.0
+1336,UCB T cells reduce TCR diversity after transplantation.,Dense,1.0,1.0,1.0
+1336,UCB T cells reduce TCR diversity after transplantation.,Hybrid (RRF),1.0,1.0,1.0
+1337,Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.,BM25,1.0,1.0,1.0
+1337,Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.,Dense,1.0,0.1,0.2890648263178879
+1337,Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1339,Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.,BM25,1.0,1.0,1.0
+1339,Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.,Dense,1.0,1.0,1.0
+1339,Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.,Hybrid (RRF),1.0,1.0,1.0
+1344,Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.,BM25,1.0,1.0,1.0
+1344,Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.,Dense,1.0,0.5,0.6309297535714575
+1344,Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.,Hybrid (RRF),1.0,0.5,0.6309297535714575
+1352,Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.,BM25,1.0,1.0,1.0
+1352,Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.,Dense,1.0,1.0,1.0
+1352,Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.,Hybrid (RRF),1.0,1.0,1.0
+1359,Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.,BM25,1.0,1.0,1.0
+1359,Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.,Dense,1.0,1.0,1.0
+1359,Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.,Hybrid (RRF),1.0,1.0,1.0
+1362,Venules have a larger lumen diameter than arterioles.,BM25,1.0,0.3333333333333333,0.5
+1362,Venules have a larger lumen diameter than arterioles.,Dense,0.0,0.0,0.0
+1362,Venules have a larger lumen diameter than arterioles.,Hybrid (RRF),1.0,0.14285714285714285,0.3333333333333333
+1363,Venules have a thinner or absent smooth layer compared to arterioles.,BM25,1.0,1.0,1.0
+1363,Venules have a thinner or absent smooth layer compared to arterioles.,Dense,0.0,0.0,0.0
+1363,Venules have a thinner or absent smooth layer compared to arterioles.,Hybrid (RRF),1.0,0.25,0.43067655807339306
+1368,Vitamin D deficiency effects the term of delivery.,BM25,0.0,0.0,0.0
+1368,Vitamin D deficiency effects the term of delivery.,Dense,1.0,0.25,0.43067655807339306
+1368,Vitamin D deficiency effects the term of delivery.,Hybrid (RRF),0.0,0.0,0.0
+1370,Vitamin D deficiency is unrelated to birth weight.,BM25,1.0,0.16666666666666666,0.3562071871080222
+1370,Vitamin D deficiency is unrelated to birth weight.,Dense,1.0,0.5,0.6309297535714575
+1370,Vitamin D deficiency is unrelated to birth weight.,Hybrid (RRF),1.0,0.25,0.43067655807339306
+1379,Women with a higher birth weight are more likely to develop breast cancer later in life.,BM25,0.5,0.3333333333333333,0.34620964322385606
+1379,Women with a higher birth weight are more likely to develop breast cancer later in life.,Dense,1.0,1.0,0.9267582364714125
+1379,Women with a higher birth weight are more likely to develop breast cancer later in life.,Hybrid (RRF),0.75,0.5,0.559008518493208
+1382,aPKCz causes tumour enhancement by affecting glutamine metabolism.,BM25,0.0,0.0,0.0
+1382,aPKCz causes tumour enhancement by affecting glutamine metabolism.,Dense,1.0,1.0,1.0
+1382,aPKCz causes tumour enhancement by affecting glutamine metabolism.,Hybrid (RRF),1.0,0.2,0.38685280723454163
+1385,cSMAC formation enhances weak ligand signalling.,BM25,1.0,1.0,1.0
+1385,cSMAC formation enhances weak ligand signalling.,Dense,1.0,0.5,0.6309297535714575
+1385,cSMAC formation enhances weak ligand signalling.,Hybrid (RRF),1.0,1.0,1.0
+1389,mTORC2 regulates intracellular cysteine levels through xCT inhibition.,BM25,1.0,1.0,1.0
+1389,mTORC2 regulates intracellular cysteine levels through xCT inhibition.,Dense,1.0,1.0,1.0
+1389,mTORC2 regulates intracellular cysteine levels through xCT inhibition.,Hybrid (RRF),1.0,1.0,1.0
+1395,p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).,BM25,0.0,0.0,0.0
+1395,p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).,Dense,1.0,0.3333333333333333,0.5
+1395,p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).,Hybrid (RRF),1.0,0.3333333333333333,0.5

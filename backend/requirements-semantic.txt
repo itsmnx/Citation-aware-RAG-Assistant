@@ -1,0 +1,5 @@
+# Optional: enables semantic search, hybrid (RRF) ranking and cross-encoder reranking.
+# Without it the app still searches papers and ranks them with BM25 only.
+# Installs PyTorch (CPU), so the download is large; embedding/reranker models download on first use.
+-r requirements.txt
+sentence-transformers>=2.7

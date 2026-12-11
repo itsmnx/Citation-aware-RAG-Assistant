@@ -1,0 +1,324 @@
+query_id,query,label,ndcg_BM25,ndcg_Dense,ndcg_Hybrid,choice_logistic,choice_random
+PLAIN-2,Do Cholesterol Statin Drugs Cause Breast Cancer?,Dense,0.7996,0.8253,0.8239,Dense,Dense
+PLAIN-12,Exploiting Autophagy to Live Longer,Dense,0.0,0.1318,0.1239,Hybrid,Hybrid
+PLAIN-23,How to Reduce Exposure to Alkylphenols Through Your Diet,Hybrid,0.449,0.3908,0.4946,Dense,Dense
+PLAIN-33,What’s Driving America’s Obesity Problem?,Dense,0.0979,0.1894,0.0717,Dense,Hybrid
+PLAIN-44,Who Should be Careful About Curcumin?,Dense,0.0,0.2617,0.2182,Dense,Dense
+PLAIN-56,Foods for Glaucoma,Dense,0.6792,0.7717,0.6304,Dense,Dense
+PLAIN-68,What is Actually in Chicken Nuggets?,Hybrid,0.4177,0.4151,0.4746,Hybrid,Hybrid
+PLAIN-78,What Do Meat Purge and Cola Have in Common?,Hybrid,0.1274,0.0,0.1441,Hybrid,Hybrid
+PLAIN-91,Chronic Headaches and Pork Parasites,Dense,0.1765,0.3798,0.3149,Dense,Dense
+PLAIN-102,Stopping Heart Disease in Childhood,Dense,0.1253,0.2063,0.2044,Dense,Hybrid
+PLAIN-112,Food Dyes and ADHD,Dense,0.4027,0.699,0.5035,BM25,Hybrid
+PLAIN-123,How Citrus Might Help Keep Your Hands Warm,Dense,0.0493,0.1676,0.1274,Hybrid,Hybrid
+PLAIN-133,Starving Tumors of Their Blood Supply,Dense,0.0,0.0804,0.0,Hybrid,Hybrid
+PLAIN-143,Are Dental X-Rays Safe?,Dense,0.4393,0.7456,0.598,BM25,Hybrid
+PLAIN-153,How Should I Take Probiotics?,Dense,0.4836,0.9479,0.7774,Dense,BM25
+PLAIN-165,Breast Cancer & Alcohol: How Much is Safe?,Dense,0.4039,0.4755,0.4571,Dense,Dense
+PLAIN-175,Diet and Cellulite,BM25,0.3686,0.2177,0.3512,BM25,BM25
+PLAIN-186,Best Treatment for Constipation,Hybrid,0.11,0.11,0.11,Dense,Dense
+PLAIN-196,Should We Avoid Titanium Dioxide?,BM25,0.5767,0.2201,0.4537,Hybrid,Hybrid
+PLAIN-207,Avoiding Cooked Meat Carcinogens,Dense,0.2579,0.6754,0.5965,Dense,Hybrid
+PLAIN-217,Plant-Based Diets for Psoriasis,Dense,0.0,0.2528,0.0,BM25,Hybrid
+PLAIN-227,Increasing Muscle Strength with Fenugreek,BM25,0.1389,0.0,0.0,BM25,Hybrid
+PLAIN-238,How Chemically Contaminated Are We?,Hybrid,0.0,0.0,0.0784,Dense,Hybrid
+PLAIN-248,Treating an Enlarged Prostate With Diet,Dense,0.1584,0.3183,0.1546,Dense,Hybrid
+PLAIN-259,Optimal Phytosterol Dose and Source,Hybrid,0.359,0.359,0.359,Dense,Dense
+PLAIN-270,Is Caffeinated Tea Really Dehydrating?,Dense,0.2837,0.2895,0.2201,Dense,Dense
+PLAIN-280,Mercury Testing Recommended Before Pregnancy,Hybrid,0.4035,0.312,0.4537,Dense,Dense
+PLAIN-291,Stool Size and Breast Cancer Risk,Dense,0.359,0.469,0.4284,Dense,Dense
+PLAIN-307,Vitamin D: Shedding some light on the new recommendations,Dense,0.3434,0.8194,0.6257,Dense,Dense
+PLAIN-320,Breast Cancer and Diet,Hybrid,0.0,0.0,0.0,Dense,Dense
+PLAIN-332,Can antioxidant-rich spices counteract the effects of a high-fat meal?,Hybrid,0.6131,0.6131,0.6131,Dense,Dense
+PLAIN-344,Dioxins Stored in Our Own Fat May Increase Diabetes Risk,Dense,0.1335,0.4402,0.1335,Dense,Dense
+PLAIN-358,Didn't another study show carnitine was good for the heart?,Hybrid,0.0,0.0,0.0,Dense,Hybrid
+PLAIN-371,Any update on the scary in vitro avocado data?,Hybrid,0.19,0.1637,0.19,Hybrid,Hybrid
+PLAIN-383,What do you think of Dr. Jenkins' take on paleolithic diets?,Hybrid,0.1461,0.1461,0.1696,Hybrid,Hybrid
+PLAIN-395,What about pepper plus turmeric in V8 juice?,Hybrid,0.0,0.0,0.0,Dense,Hybrid
+PLAIN-407,Is annatto food coloring safe?,Hybrid,0.6388,0.6388,0.6388,Hybrid,Hybrid
+PLAIN-418,Fresh fruit versus frozen--which is better?,Hybrid,0.7975,0.8671,0.8671,BM25,Hybrid
+PLAIN-430,Are krill oil supplements better than fish oil capsules?,Hybrid,0.6175,0.5758,0.6175,BM25,BM25
+PLAIN-441,Is apple cider vinegar good for you?,BM25,0.9837,0.7615,0.7777,BM25,Hybrid
+PLAIN-457,How can you believe in any scientific study?,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-468,Is vitamin D3 (cholecalciferol) preferable to D2 (ergocalciferol)?,Hybrid,0.2407,0.4261,0.4261,BM25,BM25
+PLAIN-478,accidents,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-488,adenovirus 36,Hybrid,0.9337,1.0,1.0,Dense,Dense
+PLAIN-499,African-American,BM25,0.469,0.1763,0.4131,BM25,BM25
+PLAIN-510,airport scanners,Dense,0.0,0.1513,0.1009,Hybrid,Hybrid
+PLAIN-520,Alli,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-531,alternative medicine,Dense,0.2844,0.4978,0.2212,Dense,Dense
+PLAIN-541,American Dental Association,BM25,0.3336,0.1078,0.1513,BM25,Hybrid
+PLAIN-551,amnesia,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-561,aneurysm,Hybrid,0.359,0.359,0.359,Dense,Dense
+PLAIN-571,anisakis,BM25,0.2438,0.2051,0.2247,BM25,BM25
+PLAIN-583,antinutrients,Hybrid,0.0,0.0,0.0,Dense,Hybrid
+PLAIN-593,apnea,Hybrid,0.4693,0.4693,0.4693,Hybrid,Hybrid
+PLAIN-603,Arkansas,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-613,ascorbic acid,Hybrid,0.0,0.0851,0.0851,BM25,Dense
+PLAIN-623,Atkins diet,Dense,0.2489,0.5068,0.2489,Dense,Dense
+PLAIN-634,avocados,Dense,0.1389,0.2201,0.1635,Hybrid,Hybrid
+PLAIN-645,bagels,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-660,beans,Hybrid,1.0,1.0,1.0,BM25,BM25
+PLAIN-671,benzene,Hybrid,1.0,1.0,1.0,Hybrid,Hybrid
+PLAIN-681,betel nuts,Hybrid,1.0,0.6309,1.0,BM25,BM25
+PLAIN-691,bioavailability,Hybrid,0.0,0.0,0.0,Dense,BM25
+PLAIN-701,black raspberries,Hybrid,0.3619,0.3327,0.4525,BM25,BM25
+PLAIN-711,blood clots,Dense,0.2201,0.3569,0.2201,Hybrid,Hybrid
+PLAIN-721,BMAA,Hybrid,1.0,1.0,1.0,BM25,BM25
+PLAIN-731,bone fractures,BM25,0.791,0.782,0.7564,BM25,BM25
+PLAIN-741,BPH,BM25,0.8486,0.4374,0.8007,BM25,BM25
+PLAIN-751,BRCA genes,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-761,breast pain,Dense,0.1513,0.2474,0.1513,Dense,Dense
+PLAIN-771,bronchiolitis obliterans,BM25,1.0,0.6173,0.9675,BM25,Hybrid
+PLAIN-782,Bush administration,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-792,cadaverine,BM25,0.6448,0.1303,0.5846,BM25,BM25
+PLAIN-806,caloric restriction,BM25,0.858,0.7702,0.8454,BM25,BM25
+PLAIN-817,canker sores,Hybrid,0.0,0.0,0.0,Hybrid,Dense
+PLAIN-827,carcinogens,Dense,0.4967,0.6208,0.5527,Dense,Hybrid
+PLAIN-838,carrageenan,BM25,0.8551,0.693,0.7767,BM25,Hybrid
+PLAIN-850,cauliflower,Hybrid,0.6489,0.4986,0.7184,BM25,BM25
+PLAIN-872,chanterelle mushrooms,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-882,Chernobyl,Dense,0.359,0.863,0.6872,Dense,Dense
+PLAIN-892,chickpeas,BM25,0.7273,0.4249,0.7126,Dense,Hybrid
+PLAIN-902,chlorophyll,Hybrid,0.6367,0.1391,0.6367,BM25,BM25
+PLAIN-913,cinnamon,BM25,0.9337,0.785,0.863,BM25,Hybrid
+PLAIN-924,cocaine,Dense,0.2201,0.7818,0.4886,Hybrid,Hybrid
+PLAIN-934,coffee,BM25,0.7878,0.5056,0.7001,Dense,BM25
+PLAIN-946,coma,BM25,0.3149,0.0,0.2935,BM25,BM25
+PLAIN-956,cooking methods,Dense,0.3882,0.6805,0.6688,Dense,Dense
+PLAIN-966,cortisol,BM25,0.1413,0.0,0.0,BM25,BM25
+PLAIN-977,crib death,Hybrid,0.148,0.2021,0.2961,Hybrid,Hybrid
+PLAIN-987,cumin,BM25,0.2346,0.0,0.1357,BM25,BM25
+PLAIN-997,Czechoslovakia,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1008,deafness,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1018,DHA,BM25,0.5211,0.1682,0.5181,BM25,BM25
+PLAIN-1028,dietary scoring,Hybrid,0.0,0.0,0.0,Dense,Dense
+PLAIN-1039,domoic acid,Hybrid,1.0,1.0,1.0,BM25,Hybrid
+PLAIN-1050,Dr. Dean Ornish,Dense,0.0636,0.0734,0.0,Hybrid,Hybrid
+PLAIN-1066,Dr. Walter Willett,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1088,ECMO,Hybrid,0.5531,0.5531,0.5531,BM25,Hybrid
+PLAIN-1098,eggnog,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1109,endocrine disruptors,Dense,0.6047,0.702,0.678,Dense,BM25
+PLAIN-1119,energy drinks,Hybrid,0.0,0.0,0.0,BM25,Dense
+PLAIN-1130,ergothioneine,Hybrid,1.0,1.0,1.0,Hybrid,Hybrid
+PLAIN-1141,Evidence-based medicine,Hybrid,0.2201,0.2201,0.2201,Dense,Hybrid
+PLAIN-1151,factory farming practices,Dense,0.2318,0.2876,0.1952,BM25,BM25
+PLAIN-1161,fava beans,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1172,fenugreek,Hybrid,0.2201,0.2201,0.2201,Hybrid,Hybrid
+PLAIN-1183,Finland,Hybrid,0.2895,0.1389,0.2935,BM25,BM25
+PLAIN-1193,flax oil,BM25,0.0636,0.0,0.0,BM25,BM25
+PLAIN-1203,folic acid,Dense,0.359,0.5541,0.359,Dense,BM25
+PLAIN-1214,Fosamax,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1225,fructose,Dense,0.5364,0.6461,0.6212,BM25,BM25
+PLAIN-1236,galactosemia,Hybrid,0.3392,0.3392,0.3392,Hybrid,Dense
+PLAIN-1249,genetic manipulation,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-1262,Global Burden of Disease Study,Hybrid,0.2083,0.4374,0.4537,BM25,Dense
+PLAIN-1275,goji berries,Dense,0.4537,0.5541,0.5474,Hybrid,Hybrid
+PLAIN-1288,grapes,BM25,0.7314,0.1299,0.6976,BM25,BM25
+PLAIN-1299,growth promoters,BM25,0.3052,0.2201,0.2935,BM25,BM25
+PLAIN-1309,halibut,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1320,Harvard Physicians’ Study II,BM25,0.4167,0.0,0.0,BM25,Dense
+PLAIN-1331,hearing,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-1342,heme iron,Hybrid,0.4085,0.5303,0.5353,BM25,BM25
+PLAIN-1353,hernia,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1363,Hiroshima,Dense,0.2201,0.2221,0.2201,Hybrid,Hybrid
+PLAIN-1374,hormonal dysfunction,BM25,0.11,0.0,0.0,Dense,Hybrid
+PLAIN-1387,hyperactivity,Hybrid,0.653,0.7126,0.7223,BM25,BM25
+PLAIN-1398,IGF-1,Hybrid,1.0,1.0,1.0,Dense,Dense
+PLAIN-1409,industrial toxins,Hybrid,0.0636,0.0,0.343,Dense,Dense
+PLAIN-1419,insects,Dense,0.3149,0.5107,0.4537,Hybrid,BM25
+PLAIN-1429,Iowa Women’s Health Study,Hybrid,0.0,0.0,0.0,BM25,Dense
+PLAIN-1441,Japan,Dense,0.4124,0.6122,0.5384,BM25,Hybrid
+PLAIN-1453,junk food,Hybrid,0.3052,0.4346,0.7827,Dense,BM25
+PLAIN-1463,kidney beans,BM25,0.4035,0.2832,0.3815,BM25,BM25
+PLAIN-1473,kohlrabi,BM25,1.0,0.0,0.5,Hybrid,Hybrid
+PLAIN-1485,lard,BM25,0.0948,0.0,0.0,Hybrid,Hybrid
+PLAIN-1496,leeks,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1506,leucine,BM25,0.2985,0.1389,0.2173,BM25,Hybrid
+PLAIN-1516,Lindane,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-1527,liver disease,Hybrid,0.8643,1.0,1.0,Dense,Dense
+PLAIN-1537,low-carb diets,Dense,0.0,0.6618,0.29,Dense,Hybrid
+PLAIN-1547,lyme disease,Dense,0.0,0.1171,0.0,Dense,Hybrid
+PLAIN-1557,magnesium,BM25,0.2832,0.2489,0.2489,BM25,BM25
+PLAIN-1568,maple syrup,Hybrid,1.0,0.9197,1.0,BM25,Hybrid
+PLAIN-1579,mastitis,Hybrid,0.3392,0.1696,0.3392,Dense,Dense
+PLAIN-1590,medical ethics,BM25,0.2201,0.11,0.2083,Dense,Dense
+PLAIN-1601,memory,Hybrid,0.5806,0.6911,0.7846,BM25,BM25
+PLAIN-1611,mesquite,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1621,Mevacor,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1635,milk,Dense,0.5779,1.0,0.9266,BM25,Dense
+PLAIN-1645,molasses,BM25,0.3026,0.0,0.1009,Hybrid,Hybrid
+PLAIN-1656,mouth cancer,BM25,0.1389,0.0,0.11,Dense,BM25
+PLAIN-1667,muscle health,Hybrid,0.7564,0.7467,0.8669,Dense,Dense
+PLAIN-1679,myelopathy,Dense,0.0,0.5,0.3155,Hybrid,Dense
+PLAIN-1690,National Academy of Sciences,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-1700,Native Americans,Dense,0.0,0.098,0.0,BM25,BM25
+PLAIN-1710,neurocysticercosis,Hybrid,1.0,1.0,1.0,Dense,Hybrid
+PLAIN-1721,NIH-AARP study,BM25,0.6595,0.5068,0.6325,BM25,BM25
+PLAIN-1731,norovirus,Hybrid,0.7654,0.7654,0.7654,Dense,Dense
+PLAIN-1741,nuts,Hybrid,1.0,1.0,1.0,BM25,BM25
+PLAIN-1752,okra,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1762,oral intraepithelial neoplasia,Hybrid,0.2685,0.6121,0.6193,BM25,Dense
+PLAIN-1772,organotins,Hybrid,1.0,0.9197,1.0,Hybrid,Hybrid
+PLAIN-1784,oxen meat,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1794,Panama,Hybrid,1.0,0.8503,1.0,Hybrid,Hybrid
+PLAIN-1805,Parkinson's disease,Dense,0.9337,1.0,0.9337,BM25,Dense
+PLAIN-1817,peanut butter,BM25,0.5384,0.359,0.4252,BM25,BM25
+PLAIN-1827,Peoria,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1837,pesticides,Hybrid,1.0,1.0,1.0,Dense,Dense
+PLAIN-1847,philippines,Hybrid,0.2489,0.2201,0.3052,Hybrid,BM25
+PLAIN-1857,phytic acid,BM25,0.6274,0.5474,0.5638,BM25,BM25
+PLAIN-1867,pineapples,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1877,plant-based diet,Hybrid,0.0,0.0,0.0,Dense,Dense
+PLAIN-1887,poisonous plants,Hybrid,0.0,0.0,0.0,Dense,Hybrid
+PLAIN-1897,polypropylene plastic,Dense,0.0,0.1934,0.0,Hybrid,Hybrid
+PLAIN-1909,pork,BM25,0.9337,0.6621,0.5989,BM25,BM25
+PLAIN-1919,poultry workers,Hybrid,0.7936,0.7184,0.7936,BM25,BM25
+PLAIN-1929,prenatal vitamins,Dense,0.0,0.4085,0.0,Dense,Dense
+PLAIN-1940,prolactin,Hybrid,0.359,0.359,0.359,BM25,BM25
+PLAIN-1950,prunes,Hybrid,0.2489,0.2489,0.2489,BM25,Hybrid
+PLAIN-1962,pumpkin,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1972,quinine,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-1983,rapamycin,Hybrid,1.0,1.0,1.0,BM25,BM25
+PLAIN-1995,red tea,Hybrid,0.0,0.0,0.0,Dense,BM25
+PLAIN-2009,rhabdomyolysis,Dense,0.1265,0.2108,0.1265,Dense,Dense
+PLAIN-2019,rickets,BM25,0.4693,0.0,0.2961,Hybrid,Hybrid
+PLAIN-2030,Rutin,BM25,0.1909,0.0,0.1513,Hybrid,Hybrid
+PLAIN-2040,salmon,BM25,0.767,0.4171,0.702,BM25,BM25
+PLAIN-2051,saturated fat,BM25,0.7421,0.6988,0.687,Dense,BM25
+PLAIN-2061,seafood,BM25,0.9306,0.9052,0.8611,BM25,BM25
+PLAIN-2071,serotonin,BM25,0.6473,0.3539,0.457,BM25,BM25
+PLAIN-2081,shelf life,Hybrid,1.0,0.301,1.0,BM25,BM25
+PLAIN-2092,sirtuins,Hybrid,0.6489,0.6489,0.6489,Dense,Hybrid
+PLAIN-2102,smoking,Dense,0.5384,0.8611,0.702,Dense,Dense
+PLAIN-2113,soil health,Hybrid,0.0,0.0,0.0,BM25,BM25
+PLAIN-2124,spearmint,Dense,0.359,0.5541,0.4323,BM25,Hybrid
+PLAIN-2134,Splenda,Hybrid,0.0,0.0,0.0,Hybrid,Dense
+PLAIN-2145,St. John's wort,Hybrid,0.1483,0.0741,0.1483,BM25,BM25
+PLAIN-2156,stevia,Hybrid,0.6448,0.5846,0.6448,Dense,Hybrid
+PLAIN-2167,subsidies,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-2177,sulfur,Dense,0.2588,0.5638,0.4698,BM25,BM25
+PLAIN-2187,suppositories,Hybrid,0.3833,0.235,0.3833,Hybrid,Hybrid
+PLAIN-2197,sweeteners,BM25,0.8553,0.5541,0.8007,Dense,BM25
+PLAIN-2209,taro,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-2220,tempeh,Hybrid,0.235,0.1883,0.3134,Hybrid,Hybrid
+PLAIN-2230,thiamine,Hybrid,0.0,0.0,0.0,Hybrid,BM25
+PLAIN-2240,titanium dioxide,BM25,0.5959,0.2985,0.5271,Hybrid,Hybrid
+PLAIN-2250,tongue worm,Dense,0.0,0.1846,0.0,Hybrid,Hybrid
+PLAIN-2261,trans fats,Hybrid,0.449,0.3719,0.5834,BM25,BM25
+PLAIN-2271,Tufts,Hybrid,0.0,0.0,0.0784,Hybrid,Hybrid
+PLAIN-2281,turnips,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-2291,ultra-processed foods,BM25,0.4522,0.0,0.1208,BM25,BM25
+PLAIN-2301,uterine health,Dense,0.0,0.3437,0.2579,Dense,Dense
+PLAIN-2311,veal,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-2321,veggie chicken,Hybrid,0.0,0.0,0.0,Hybrid,Dense
+PLAIN-2332,viral infections,Dense,0.5101,0.8669,0.6595,BM25,BM25
+PLAIN-2343,vitamin K,Hybrid,0.0,0.0,0.0,BM25,BM25
+PLAIN-2354,walnut oil,Hybrid,0.5531,0.3008,0.5531,BM25,BM25
+PLAIN-2364,weight gain,Hybrid,0.0,0.0,0.0,BM25,BM25
+PLAIN-2375,whiting,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-2386,worms,Dense,0.0,0.1799,0.1331,Hybrid,BM25
+PLAIN-2396,Yale,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-2408,Zoloft,Hybrid,0.0,0.0,0.0,Hybrid,Dense
+PLAIN-2430,Preventing Brain Loss with B Vitamins?,Hybrid,0.3937,0.5969,0.619,Dense,Dense
+PLAIN-2440,More Than an Apple a Day: Combating Common Diseases,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-2450,Are Organic Foods Safer?,BM25,0.3149,0.1737,0.2122,Dense,Dense
+PLAIN-2460,Diabetes as a Disease of Fat Toxicity,BM25,0.4004,0.3441,0.3256,Dense,Dense
+PLAIN-2470,Is Milk Good for Our Bones?,Dense,0.0961,0.7546,0.6092,Dense,Dense
+PLAIN-2480,Preventing Ulcerative Colitis with Diet,Dense,0.1479,0.3181,0.2279,BM25,Dense
+PLAIN-2490,The Actual Benefit of Diet vs. Drugs,BM25,0.5305,0.1335,0.3199,Dense,Hybrid
+PLAIN-2500,The Saturated Fat Studies: Buttering Up the Public,Hybrid,0.0549,0.2083,0.341,Dense,Dense
+PLAIN-2510,Coffee and Artery Function,BM25,0.8318,0.5927,0.7628,Dense,Dense
+PLAIN-2520,Caloric Restriction vs. Plant-Based Diets,BM25,0.1247,0.055,0.1012,BM25,BM25
+PLAIN-2530,Infectobesity: Adenovirus 36 and Childhood Obesity,Dense,0.9277,0.9633,0.9322,Dense,BM25
+PLAIN-2540,Does Cholesterol Size Matter?,Hybrid,0.2652,0.4339,0.5478,Dense,Dense
+PLAIN-2550,Barriers to Heart Disease Prevention,Hybrid,0.0384,0.0,0.0737,Dense,Dense
+PLAIN-2560,Childhood Constipation and Cow’s Milk,Dense,0.7885,0.9364,0.8604,Dense,Dense
+PLAIN-2570,Diabetics Should Take Their Pulses,Hybrid,0.2445,0.2278,0.2445,Dense,Hybrid
+PLAIN-2580,Academy of Nutrition and Dietetics Conflicts of Interest,Hybrid,0.3746,0.3746,0.3942,BM25,BM25
+PLAIN-2590,Do Vegetarians Get Enough Protein?,Dense,0.0329,0.2521,0.2172,Dense,Hybrid
+PLAIN-2600,Eggs and Arterial Function,Dense,0.1936,0.65,0.568,Dense,Dense
+PLAIN-2610,Treating Asthma With Plants vs. Supplements?,Dense,0.2895,0.4931,0.3312,Dense,Dense
+PLAIN-2620,Phytates for the Treatment of Cancer,BM25,0.2895,0.0793,0.1284,Dense,Dense
+PLAIN-2630,Alkylphenol Endocrine Disruptors and Allergies,Hybrid,0.4374,0.4983,0.662,Dense,Dense
+PLAIN-2640,Chicken Salmonella Thanks to Meat Industry Lawsuit,BM25,0.5993,0.5845,0.5956,Hybrid,BM25
+PLAIN-2650,Turmeric Curcumin and Osteoarthritis,BM25,0.492,0.3811,0.4226,Dense,BM25
+PLAIN-2660,How Long to Detox From Fish Before Pregnancy?,Hybrid,0.2579,0.0851,0.3031,Dense,BM25
+PLAIN-2670,Is Caramel Color Carcinogenic?,Hybrid,0.2996,0.2996,0.2996,Dense,Hybrid
+PLAIN-2680,Counteracting the Effects of Dioxins Through Diet,BM25,0.2705,0.1712,0.1608,Dense,Dense
+PLAIN-2690,Chronic Headaches and Pork Tapeworms,Dense,0.1389,0.4553,0.3594,Dense,Dense
+PLAIN-2700,Heart Disease Starts in Childhood,Dense,0.1891,0.4064,0.2996,Hybrid,BM25
+PLAIN-2710,Artificial Food Colors and ADHD,Dense,0.5305,0.678,0.6263,BM25,BM25
+PLAIN-2720,Keeping Your Hands Warm With Citrus,Hybrid,0.2048,0.1988,0.2489,Hybrid,Hybrid
+PLAIN-2730,Anti-Angiogenesis: Cutting Off Tumor Supply Lines,Dense,0.2991,0.708,0.5373,Hybrid,Hybrid
+PLAIN-2740,Cancer Risk From CT Scan Radiation,Dense,0.4571,0.6446,0.4555,BM25,BM25
+PLAIN-2750,Preventing the Common Cold with Probiotics?,Dense,0.5153,0.7571,0.5915,Dense,BM25
+PLAIN-2760,Eating Healthy on a Budget,Dense,0.0,0.226,0.0,Dense,Hybrid
+PLAIN-2770,Flaxseeds & Breast Cancer Survival: Clinical Evidence,BM25,0.3899,0.38,0.3804,Dense,Dense
+PLAIN-2780,Do Fruit & Nut Bars Cause Weight Gain?,Dense,0.3974,0.5131,0.4813,BM25,Dense
+PLAIN-2790,Titanium Dioxide & Inflammatory Bowel Disease,BM25,0.6422,0.5321,0.5821,BM25,BM25
+PLAIN-2800,Prolonged Liver Function Enhancement From Broccoli,Hybrid,0.058,0.0499,0.0945,Dense,Hybrid
+PLAIN-2810,Apple Juice May Be Worse Than Sugar Water,BM25,0.0822,0.0,0.0548,BM25,Hybrid
+PLAIN-2820,Preventing Strokes with Diet,Hybrid,0.0,0.0,0.0,Dense,Dense
+PLAIN-2830,Neurobiology of Artificial Sweeteners,BM25,0.403,0.2751,0.3194,BM25,Hybrid
+PLAIN-2840,Benefits of Fenugreek Seeds,Hybrid,0.0,0.0,0.0,BM25,BM25
+PLAIN-2850,More Antibiotics In White Meat or Dark Meat?,Hybrid,0.0,0.0,0.0,Dense,BM25
+PLAIN-2860,BPA Plastic and Male Sexual Dysfunction,Hybrid,1.0,1.0,1.0,BM25,BM25
+PLAIN-2870,Filled Full of Lead,Hybrid,0.0,0.0,0.0902,Hybrid,BM25
+PLAIN-2880,The Answer to the Pritikin Puzzle,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-2890,To Snack or Not to Snack?,Hybrid,0.1554,0.2276,0.2276,BM25,BM25
+PLAIN-2900,Boosting Good Bacteria in the Colon Without Probiotics,BM25,0.0814,0.0,0.0,Dense,Hybrid
+PLAIN-2910,Optimal Phytosterol Dose,Hybrid,0.2044,0.3239,0.3239,Dense,Hybrid
+PLAIN-2920,Human Neurotransmitters in Plants,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-2930,Kiwifruit for Irritable Bowel Syndrome,Dense,0.3608,0.451,0.4129,BM25,Hybrid
+PLAIN-2940,Dietary Treatment of Crohn's Disease,Hybrid,0.0,0.0,0.0,Dense,Hybrid
+PLAIN-2950,Unsafe at Any Feed,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-2960,Pharmacists Versus Health Food Store Employees: Who Gives Better Advice?,BM25,0.3274,0.0,0.2398,Hybrid,Hybrid
+PLAIN-2970,Preventing Cataracts with Diet,Dense,0.0,0.498,0.1201,Dense,Dense
+PLAIN-2981,Cheese Mites and Maggots,BM25,0.5031,0.4312,0.4312,Hybrid,Hybrid
+PLAIN-2991,Cholesterol and Lower Back Pain,Dense,0.3066,0.3869,0.3066,BM25,Dense
+PLAIN-3001,EPIC Findings on Lymphoma,Hybrid,0.3066,0.3066,0.3066,BM25,BM25
+PLAIN-3014,Sometimes the Enzyme Myth Is True,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-3026,Vitamin C-Enriched Bacon,Hybrid,0.3333,0.6309,0.6309,BM25,Hybrid
+PLAIN-3037,Out of the Lab Onto the Track,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-3053,Dragon's Blood,Hybrid,0.7654,0.4693,0.7654,BM25,Hybrid
+PLAIN-3063,Better Than Goji Berries,Hybrid,0.0,0.0,0.0,BM25,Dense
+PLAIN-3074,How to Help Prevent Abdominal Aortic Aneurysms,Hybrid,1.0,1.0,1.0,Hybrid,Dense
+PLAIN-3085,The Difficulty of Arriving at a Vitamin D Recommendation,Hybrid,0.5641,0.5706,0.8772,Dense,Dense
+PLAIN-3097,Amyloid and Apple Juice,Hybrid,0.477,0.477,0.477,BM25,BM25
+PLAIN-3116,Dietary Guidelines: From Dairies to Berries,Hybrid,0.0,0.0,0.0,Dense,Dense
+PLAIN-3131,Are Avocados Good for You?,Dense,0.2321,0.3679,0.2537,Dense,Dense
+PLAIN-3141,Relieving Yourself of Excess Estrogen,Hybrid,0.0866,0.0866,0.1498,Hybrid,Hybrid
+PLAIN-3151,Too Much Iodine Can Be as Bad as Too Little,Hybrid,0.0,0.5606,0.6048,BM25,BM25
+PLAIN-3161,Is Milk and Mucus a Myth?,Dense,0.3608,0.4672,0.4177,Hybrid,Hybrid
+PLAIN-3171,Convergence of Evidence,BM25,0.2308,0.0601,0.1138,Hybrid,BM25
+PLAIN-3181,Is Dragon Fruit Good For You?,Hybrid,0.0,0.0,0.0,Dense,Hybrid
+PLAIN-3191,Is Distilled Fish Oil Toxin-Free?,Hybrid,0.1854,0.232,0.3141,BM25,Hybrid
+PLAIN-3201,Acne & Cancer Connection,BM25,0.2566,0.0,0.1091,BM25,Hybrid
+PLAIN-3211,Overdosing on Greens,Hybrid,0.0,0.0,0.0,Hybrid,Hybrid
+PLAIN-3221,Dietary Theory of Alzheimer's,Dense,0.0,0.0777,0.0,Dense,Dense
+PLAIN-3231,Meat & Multiple Myeloma,Dense,0.0,0.2366,0.0,Dense,Dense
+PLAIN-3241,Apthous Ulcer Mystery Solved,Dense,0.0,0.3608,0.0,Hybrid,Hybrid
+PLAIN-3251,EPIC Study,Hybrid,0.0643,0.0,0.0902,BM25,BM25
+PLAIN-3261,Update on Herbalife®,BM25,0.1498,0.0,0.0945,Dense,BM25
+PLAIN-3271,Saturated Fat & Cancer Progression,Dense,0.0,0.0734,0.0,Dense,Dense
+PLAIN-3281,Aluminum in Vaccines vs. Food,Hybrid,0.3239,0.3239,0.375,BM25,Dense
+PLAIN-3292,Are Multivitamins Good For You?,Hybrid,0.6452,0.7323,0.7412,Dense,Dense
+PLAIN-3302,Fish Fog,Hybrid,0.2942,0.0,0.2942,Hybrid,Hybrid
+PLAIN-3312,Sexually Transmitted Fish Toxin,Dense,0.1209,0.3391,0.3341,BM25,BM25
+PLAIN-3322,Veggies vs. Cancer,Hybrid,0.0734,0.11,0.1396,Dense,Dense
+PLAIN-3332,Alcohol Risks vs. Benefits,Dense,0.361,0.7668,0.6924,Dense,Dense
+PLAIN-3342,Is Coconut Milk Good For You?,BM25,0.7654,0.4982,0.7039,BM25,BM25
+PLAIN-3352,Boosting Heart Nerve Control,Hybrid,0.0,0.0,0.0,BM25,Hybrid
+PLAIN-3362,Kuna Indian Secret,BM25,0.5283,0.3239,0.5174,BM25,BM25
+PLAIN-3372,The Healthiest Sweetener,Dense,0.0,0.2123,0.0,Dense,Dense
+PLAIN-3382,Are Artificial Colors Bad for You?,Dense,0.2757,0.6096,0.4102,Dense,Dense
+PLAIN-3392,Healthiest Airplane Beverage,Hybrid,0.0,0.0,0.0948,Hybrid,Hybrid
+PLAIN-3402,Antioxidant Content of 300 Foods,Dense,0.0,0.0734,0.0,Dense,Dense
+PLAIN-3412,Plant vs. Cow Calcium,Hybrid,0.2734,0.3218,0.3919,Hybrid,Dense
+PLAIN-3422,Vitamin Supplements Worth Taking,Dense,0.0354,0.0455,0.0392,Dense,BM25
+PLAIN-3432,Healthy Chocolate Milkshakes,BM25,0.312,0.1299,0.1682,Hybrid,Hybrid
+PLAIN-3442,The Healthiest Vegetables,Hybrid,0.0,0.0,0.0,Dense,Dense
+PLAIN-3452,Bowel Movement Frequency,BM25,0.5648,0.1022,0.2555,BM25,Dense
+PLAIN-3462,Olive Oil and Artery Function,Hybrid,0.6217,0.6311,0.639,BM25,Dense
+PLAIN-3472,How Doctors Responded to Being Named a Leading Killer,Dense,0.0,0.228,0.0386,Hybrid,Hybrid
